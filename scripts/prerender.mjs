@@ -603,6 +603,12 @@ City: Delhi / Gurgaon / Noida</code></pre>
       ${caseStudiesHtml('school')}
       <h2>Occasions We Cover</h2>
       <p>Annual Day activities, Art Week celebrations, inter-school events, student orientation days, Teacher's Day programmes, farewell events, college fests, and creative enrichment classes. Curriculum-aligned sessions available for CBSE and ICSE schools.</p>
+      <h2>Planning Guides for Schools</h2>
+      <ul>
+        <li><a href="/blog/annual-day-activity-ideas-schools-delhi-ncr">Annual Day Activity Ideas for Schools in Delhi NCR (Art-Based Edition)</a></li>
+        <li><a href="/blog/bottle-lamp-art-workshop-school-delhi-ncr">Bottle Lamp Art Workshop for Schools: How Jaypee Public School Noida Did It</a></li>
+        <li><a href="/blog/summer-art-workshop-for-schools-delhi-ncr">Summer Art Workshops for Schools in Delhi NCR — A Complete Planning Guide</a></li>
+      </ul>
       <h2>Frequently Asked Questions</h2>
       <h3>What art activities work best for a school annual day in Delhi NCR?</h3>
       <p>The most popular annual day art activities are Tote Bag Painting, Mandala Art, Lippan Art, and Tie and Dye. All four produce a finished piece in 60 to 90 minutes, require no prior experience, and scale to groups of 50 to 300+ students.</p>
@@ -636,11 +642,11 @@ City: Delhi / Gurgaon / Noida</code></pre>
   // ── Private art workshops ─────────────────────────────────────────────────
   {
     path: '/private-art-workshops',
-    title: 'Art Workshops for Private Events in Delhi NCR | Kraftykinni',
-    description: 'Art workshops for birthday parties, kitty parties & bachelorettes in Delhi NCR. ₹600/person, all materials included. Fevicryl-certified artist.',
-    h1: 'Art Workshops for Private Celebrations in Delhi NCR',
+    title: 'Birthday & Kitty Party Art Workshops Delhi NCR | Kraftykinni',
+    description: 'Art workshops for birthday parties, kitty parties & bachelorettes in Delhi NCR. ₹600–₹800/person, all materials included. Fevicryl-certified artist.',
+    h1: 'Birthday & Kitty Party Art Workshops in Delhi NCR',
     bodyContent: `
-      <h1>Art Workshops for Private Celebrations in Delhi NCR</h1>
+      <h1>Birthday &amp; Kitty Party Art Workshops in Delhi NCR</h1>
       <p>Kraftykinni conducts hands-on art workshops for private events across Delhi, Gurgaon and Noida — including birthday parties, kitty parties, bachelorette parties, and baby showers. Every participant creates something real and takes it home. All materials are included. Sessions are led by Shramita Govil, Fevicryl-certified artist with 50+ workshops and 1,500+ happy participants.</p>
       <h2>Private Events We Specialise In</h2>
       <h3>Birthday Parties</h3>
@@ -656,6 +662,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <h2>Frequently Asked Questions</h2>
       <h3>Which art workshop is best for a birthday party in Delhi?</h3>
       <p>Boho Canvas Art and Glass Painting are our most popular birthday party choices. Both produce beautiful, display-ready artwork that guests keep as a memory of the occasion.</p>
+      <h3>How much does a birthday party art workshop cost in Delhi NCR?</h3>
+      <p>Birthday party art workshops are priced at ₹600–₹800 per person, with all materials included. Private bookings start from groups of 10, and a 50% deposit confirms your date.</p>
       <h3>Can you conduct a workshop at my home or a private venue?</h3>
       <p>Yes — we come to you. We travel anywhere in Delhi, Gurgaon, and Noida. We bring all supplies and set up before guests arrive. You only need tables, chairs, and adequate lighting.</p>
       <h3>What is the minimum group size for a private art workshop?</h3>
@@ -735,6 +743,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <h2>Who wrote it</h2>
       <p>Kraftykinni runs art workshops for companies, schools and private groups in Delhi, Gurgaon and Noida. The studio is led by Shramita Govil, a Fevicryl Certified Artist. This guide is the home version of the <a href="/workshops/block-printing">Kraftykinni block printing workshop</a>.</p>
       <h2>Questions</h2>
+      <h3>Is this a video course?</h3>
+      <p>No. It is a text-and-photo PDF guide with no videos. If you would rather learn in person, Kraftykinni runs block printing workshops in Delhi, Gurgaon and Noida.</p>
       <h3>Do I need any experience?</h3>
       <p>No. The guide starts from a plain piece of fabric and goes one step at a time.</p>
       <h3>Are the pictures real?</h3>
@@ -1434,7 +1444,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <h2>Why Private Sessions Work Well for Visitors to India</h2>
       <p>A private session fits around a travel itinerary rather than the other way round, and it can run wherever the guest already is — a hotel room, a serviced apartment, or a private residence. It works well for families, small friend groups, or a parent and child looking for a hands-on introduction to an Indian craft.</p>
       <h2>Book a Private Block Printing Workshop in Delhi NCR</h2>
-      <p>Kraftykinni runs private block printing sessions across Delhi, Gurgaon, and Noida. Larger private group bookings (10+ participants) start at ₹600–₹800 per person, all materials included. For a smaller or custom session, WhatsApp +91 9599622210 with your dates, location, and group size.</p>
+      <p>Kraftykinni runs private block printing sessions across Delhi, Gurgaon, and Noida. Larger private group bookings (10+ participants) start at ₹600–₹800 per person, all materials included. For a smaller or custom session, WhatsApp +91 9599622210 with your dates, location, and group size. To try the technique at home first, there is a <a href="/block-printing-guide">29-page beginner PDF guide to block printing at home</a>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>Can tourists visiting Delhi book a private block printing workshop?</h3>
       <p>Yes. Kraftykinni runs private block printing sessions for visitors to Delhi NCR, including at hotels and private residences. WhatsApp +91 9599622210 with your dates, location, and group size.</p>
@@ -1450,15 +1460,15 @@ City: Delhi / Gurgaon / Noida</code></pre>
   // ── Workshop detail pages ─────────────────────────────────────────────────
   {
     path: '/workshops/lippan-art',
-    title: 'Lippan Art Workshop Delhi NCR — Mirror Work | Kraftykinni',
-    description: 'Lippan Art workshop in Delhi NCR — Kutch mirror work in a guided session. Corporate, schools & events. All materials included. ₹600–₹800/person.',
+    title: 'Lippan Art Workshop Delhi NCR — ₹600/person | Kraftykinni',
+    description: 'Lippan Art workshop in Delhi NCR: Kutch clay & mirror work, no experience needed. 2–2.5 hours, groups of 20–200+. ₹600–₹800/person, materials included.',
     h1: 'Lippan Art Workshop in Delhi NCR',
     bodyContent: `<h1>Lippan Art Workshop in Delhi NCR</h1><p>Lippan Art is a centuries-old folk craft from the Kutch region of Gujarat where artisans use clay and mirror work to create intricate wall decorations. In our Lippan Art workshop, participants experience this meditative craft firsthand — shaping clay patterns, embedding mirrors, and creating a piece of genuine Indian heritage they can take home. It is one of our most requested activities for corporate teams and school groups alike.</p><p>Materials for the session include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> craft clay and acrylic colours — the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A finished Lippan Art wall piece with clay patterning and embedded mirrors — a unique, display-ready piece of folk art.</p><h2>Who it is for</h2><p>Perfect for corporate team-building events, school art days, college fests, and private parties. No prior art experience needed. Duration: 2 to 2.5 hours. Group size: 20 to 200+ participants. Location: Delhi, Gurgaon, Noida and online pan-India. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The meditative, repetitive nature of shaping clay and placing mirrors creates a calm, focused atmosphere — a rare and valuable contrast to the pace of corporate life. Every participant produces a strikingly beautiful piece, regardless of prior art experience. Lippan Art is one of the highest-rated activities in participant feedback across all ${TOTAL_WORKSHOPS} Kraftykinni workshops.</p>${workshopFaqHtml('lippan-art')}`,
   },
   {
     path: '/workshops/mandala-art',
-    title: 'Mandala Art Workshop Delhi NCR — Stress Relief | Kraftykinni',
-    description: 'Mandala Art workshop in Delhi NCR: meditative, stress-relieving mandala painting for teams, schools & events. ₹600–₹800/person, all materials included.',
+    title: 'Mandala Art Workshop Delhi NCR — ₹600/person | Kraftykinni',
+    description: 'Mandala Art workshop in Delhi NCR: meditative painting for teams, schools & events. No experience needed, 1.5–2 hours. ₹600–₹800/person, all materials.',
     h1: 'Mandala Art Workshop in Delhi NCR',
     bodyContent: `<h1>Mandala Art Workshop in Delhi NCR</h1><p>Mandala art is one of the most universally loved art forms — symmetrical, meditative, and endlessly satisfying to create. Our Mandala Art workshops guide participants through building their own mandala from the centre outward, using dotting tools, colours, and repetitive patterns that calm the mind and engage full attention. Popular as a corporate wellness activity and equally loved by school students.</p><p>According to <a href="https://en.wikipedia.org/wiki/Mandala" rel="noopener">Wikipedia</a>, the mandala's radial, symmetrical design has long been used across Hindu and Buddhist traditions as a focus for meditation — the same repetitive, centring quality that makes it work well as a group wellness activity.</p><h2>What you make</h2><p>A colourful, symmetric mandala artwork on canvas or paper — a beautiful piece to display or gift.</p><h2>Who it is for</h2><p>Ideal for corporate wellness sessions, mental health awareness events, school art days, and team-building retreats. Duration: 1.5 to 2 hours. Pricing from ₹600 per person. All materials included.</p><h2>Why mandala art works as a corporate activity</h2><p>Scientific research consistently links repetitive pattern-making with reduced cortisol levels and improved focus. For HR teams planning a wellness day, a mindfulness workshop, or simply a positive break from the work week, Mandala Art delivers measurable impact alongside a beautiful physical takeaway.</p>${workshopFaqHtml('mandala-art')}`,
   },
@@ -1471,8 +1481,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   },
   {
     path: '/workshops/boho-canvas',
-    title: 'Boho Canvas Workshop Delhi NCR — Abstract Art | Kraftykinni',
-    description: 'Boho Canvas Art workshop in Delhi NCR. Guided abstract canvas painting for corporate teams, schools & events. All materials included. ₹600–₹800/person.',
+    title: 'Boho Canvas Workshop Delhi NCR — ₹600/person | Kraftykinni',
+    description: 'Boho Canvas workshop in Delhi NCR: earthy abstract painting, no drawing skills needed. 1.5–2 hours, all materials included. ₹600–₹800/person.',
     h1: 'Boho Canvas Art Workshop in Delhi NCR',
     bodyContent: `<h1>Boho Canvas Art Workshop in Delhi NCR</h1><p>Boho Canvas Art combines warm earthy tones, abstract composition, and layered textures into a painting style that looks impressive but requires no drawing skills. Participants learn to blend colours, layer shapes, and create the bohemian aesthetic that has become one of the most popular contemporary art styles for home décor. Each canvas is unique to the person who painted it.</p><p>Materials for the session include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> acrylic colours, the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A finished boho-style canvas painting in earthy, warm tones — ready to hang at home or gift.</p><h2>Who it is for</h2><p>Popular choice for corporate team events, art days at schools and colleges, and private birthday or kitty parties. Duration: 1.5 to 2 hours. All materials included. Pricing from ₹600 per person.</p>${workshopFaqHtml('boho-canvas')}`,
   },
@@ -1530,8 +1540,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   },
   {
     path: '/workshops/texture-art',
-    title: 'Texture Art Workshop Delhi NCR — Beginner | Kraftykinni',
-    description: 'Texture Art workshop in Delhi NCR. Layered mixed-media canvas — tissue, acrylic & paste. Beginner-friendly. Corporate, schools & events. From ₹600/person.',
+    title: 'Texture Art Workshop Delhi NCR — ₹600/person | Kraftykinni',
+    description: 'Texture Art workshop in Delhi NCR: layered tissue, acrylic paste & paint canvas. Beginner-friendly, 1.5–2 hours, all materials included. From ₹600/person.',
     h1: 'Texture Art Workshop in Delhi NCR',
     bodyContent: `<h1>Texture Art Workshop in Delhi NCR</h1>
       <p>Texture Art uses layered materials — tissue paper, acrylic paste, fabric scraps, and paint — to build deeply tactile canvases with real physical dimension. Because the process is abstract and exploratory, there is no wrong way to do it, making it ideal for participants who feel intimidated by art. The results consistently surprise people — what begins as a messy layering process resolves into rich, gallery-quality wall art.</p>
@@ -1623,8 +1633,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   // ── Cap Painting ─────────────────────────────────────────────────────────
   {
     path: '/workshops/cap-painting',
-    title: 'Cap Painting Workshop Delhi NCR | Kraftykinni',
-    description: 'Cap Painting workshop in Delhi NCR. Hand-paint a plain cap with florals or your own design. All materials included. ₹600–₹800/person.',
+    title: 'Cap Painting Workshop Delhi NCR — ₹600/person | Kraftykinni',
+    description: 'Cap Painting workshop in Delhi NCR: hand-paint a plain cotton cap with florals or your own design. 1.5–2 hours, materials included. ₹600–₹800/person.',
     h1: 'Cap Painting Workshop in Delhi NCR',
     bodyContent: `<h1>Cap Painting Workshop in Delhi NCR</h1><p>Cap Painting gives each participant a plain cotton cap and fabric paints to build a personalised design across the panel and brim — florals, lettering, abstract colour blocks, or a favourite motif. The compact surface keeps the session quick and focused, and the finished cap is something participants actually wear afterward.</p><p>Materials include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> fabric colours, the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A hand-painted cotton cap with a personalised design — wearable, durable, and ready to use immediately.</p><h2>Who it is for</h2><p>Popular for college fests, corporate gifting days, birthday parties, and school craft sessions. Duration: 1.5 to 2 hours. All materials included. Pricing from ₹600 per person.</p>${workshopFaqHtml('cap-painting')}`,
   },
@@ -2915,7 +2925,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
     ],
     bodyContent: `<h1>Block Printing Workshop in Delhi NCR: How a Session Works, What You Print and Booking</h1>
       <p>In a block printing workshop, each participant loads a carved wooden block with fabric colour and stamps it onto cloth, building a repeat pattern by hand. The rhythm of loading, pressing and lifting is relaxing, and the result is a fabric piece people actually use.</p>
-      <p>This guide explains how a Kraftykinni session runs, what you print, who books it and what booking involves in Delhi, Gurgaon and Noida. The full workshop page is <a href="/workshops/block-printing">Block Printing</a>.</p>
+      <p>This guide explains how a Kraftykinni session runs, what you print, who books it and what booking involves in Delhi, Gurgaon and Noida. The full workshop page is <a href="/workshops/block-printing">Block Printing</a>. If you would rather start at home, there is also a <a href="/block-printing-guide">29-page beginner PDF guide to block printing at home</a>.</p>
       <h2>Materials Included</h2>
       <p>Kraftykinni supplies everything and sets it up at each workstation before the session begins: carved wooden blocks, fabric colours, printing pads and a fabric item to print on. Blocks come in traditional geometric, floral and paisley designs.</p>
       <h2>How a Block Printing Session Works</h2>

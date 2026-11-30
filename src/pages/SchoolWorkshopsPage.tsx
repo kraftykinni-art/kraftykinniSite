@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { blogPosts } from '../data/blogPosts';
 import { motion } from 'motion/react';
 import { Sparkles, ArrowRight, CheckCircle2, Users, Clock, Package } from 'lucide-react';
 import { workshopsData } from '../data/workshops';
@@ -89,7 +90,19 @@ const gradeGroups = [
   },
 ];
 
+// Existing blog posts that help a school coordinator plan an event. The posts
+// are looked up by slug, so titles and links always match the live blog data.
+const schoolGuideSlugs = [
+  'annual-day-activity-ideas-schools-delhi-ncr',
+  'bottle-lamp-art-workshop-school-delhi-ncr',
+  'summer-art-workshop-for-schools-delhi-ncr',
+];
+
 export default function SchoolWorkshopsPage() {
+  const schoolGuides = schoolGuideSlugs
+    .map((slug) => blogPosts.find((p) => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
   const title = 'School Art Workshops Delhi NCR — Annual Day | Kraftykinni';
   const description =
     'Art workshops for schools in Delhi NCR. Annual Day, Art Week & student events. ₹600/student, all materials included. Facilitator travels to your school.';
@@ -392,6 +405,30 @@ export default function SchoolWorkshopsPage() {
             ))}
           </div>
         </section>
+
+        {/* Planning guides — links to existing school-related blog posts */}
+        {schoolGuides.length > 0 && (
+          <section className="py-16 bg-brand-offwhite">
+            <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+              <h2 className="font-serif text-3xl font-bold text-brand-slate text-center mb-8">
+                Planning Guides for <span className="text-brand-pink italic">Schools</span>
+              </h2>
+              <ul className="space-y-4">
+                {schoolGuides.map((post) => (
+                  <li key={post.slug}>
+                    <Link
+                      to={`/blog/${post.slug}`}
+                      className="block p-5 bg-white rounded-2xl border border-gray-100 hover:border-brand-pink/40 transition-colors"
+                    >
+                      <span className="font-serif font-bold text-brand-slate">{post.title}</span>
+                      <span className="block text-sm text-gray-600 font-light mt-1">{post.excerpt}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         {/* FAQ section — visible content matching schema */}
         <PricingFAQ extraFaqs={schoolFaqs} />

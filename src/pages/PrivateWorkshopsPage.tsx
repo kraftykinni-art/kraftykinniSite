@@ -99,6 +99,10 @@ const privateFaqs = [
     a: 'Boho Canvas Art and Glass Painting are our most popular birthday party choices. Both produce beautiful, display-ready artwork that guests keep as a memory. Lippan Art works brilliantly for groups who want something more tactile and meditative. We always recommend based on your group size, age range, and how hands-on you want the experience to be.',
   },
   {
+    q: 'How much does a birthday party art workshop cost in Delhi NCR?',
+    a: 'Birthday party art workshops are priced at ₹600–₹800 per person, with all materials included. Private bookings start from groups of 10, and a 50% deposit confirms your date.',
+  },
+  {
     q: 'Can you conduct an art workshop at my home or a private venue?',
     a: 'Absolutely — we come to you. Whether it is your living room, a farmhouse, a hotel banquet hall, or a rented café space, we bring all supplies and set up before guests arrive. We only need tables, chairs, and adequate lighting.',
   },
@@ -125,8 +129,8 @@ const privateFaqs = [
 export default function PrivateWorkshopsPage() {
   const bookNow = useBookNow();
 
-  const title       = 'Art Workshops for Private Events in Delhi NCR | Kraftykinni';
-  const description = 'Art workshops for birthday parties, kitty parties & bachelorettes in Delhi NCR. ₹600/person, all materials included. Fevicryl-certified artist.';
+  const title       = 'Birthday & Kitty Party Art Workshops Delhi NCR | Kraftykinni';
+  const description = 'Art workshops for birthday parties, kitty parties & bachelorettes in Delhi NCR. ₹600–₹800/person, all materials included. Fevicryl-certified artist.';
   const canonical   = 'https://kraftykinni.in/private-art-workshops';
 
   const privateActivities = workshopsData.filter((w) =>
@@ -235,8 +239,8 @@ export default function PrivateWorkshopsPage() {
                 </div>
 
                 <h1 className="font-serif text-5xl md:text-6xl font-bold text-brand-slate leading-tight mb-6">
-                  Art Workshops for <br />
-                  <span className="text-brand-pink italic">Private Celebrations</span>
+                  Birthday &amp; Kitty Party <br />
+                  <span className="text-brand-pink italic">Art Workshops in Delhi NCR</span>
                 </h1>
 
                 <p className="text-lg text-gray-600 font-light leading-relaxed mb-4">

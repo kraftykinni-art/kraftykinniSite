@@ -29,6 +29,10 @@ const faqs = [
     a: `One PDF (A4, ${G.pages} pages) that you download straight after paying. Read it on a phone or tablet, or print the quick-start and practice pages.`,
   },
   {
+    q: 'Is this a video course?',
+    a: 'No. It is a text-and-photo PDF guide with no videos. If you would rather learn in person, Kraftykinni runs block printing workshops in Delhi, Gurgaon and Noida.',
+  },
+  {
     q: 'Do I need any experience?',
     a: 'No. The guide starts from a plain piece of fabric and goes one step at a time.',
   },
