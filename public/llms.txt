@@ -77,6 +77,7 @@ Booking: 7 days advance notice, 50% deposit confirms a booking, minimum 20 parti
 - [Children's Day Art Workshop in Gurgaon](https://kraftykinni.in/blog/childrens-day-art-workshop-gurgaon-kia-showroom.md): Kraftykinni ran 4 kids' art workshops for 20 children at the Allied Kia showroom in Gurgaon on Children's Day. See the crafts and plan your own event.
 - [Block Printing Tote Bag Workshop Delhi](https://kraftykinni.in/blog/block-printing-tote-bag-workshop-british-high-commission.md): Kraftykinni ran a block printing tote bag workshop for kids and adults at the British High Commission, New Delhi. See the totes, method and how to book.
 - [Christmas Art Workshop Delhi NCR](https://kraftykinni.in/blog/christmas-art-workshop-corporate-schools-delhi-ncr.md): Christmas art workshop ideas for Delhi NCR offices and schools: bottle lamps, glass painting, clay and tote bags. From ₹600/person, materials included.
+- [Christmas Craft Workshop Ideas Delhi NCR](https://kraftykinni.in/blog/christmas-craft-workshop-ideas-delhi-ncr.md): 9 Christmas craft workshop ideas for Delhi NCR schools, offices and parties: caps, totes, magnets, jars and more. From ₹600/person, materials included.
 
 ## Agent resources
 - Any page above is also available as clean Markdown at the same URL with a .md extension, or via `Accept: text/markdown`

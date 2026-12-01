@@ -3292,7 +3292,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
         'description': "Christmas art workshop ideas for Delhi NCR offices and schools: bottle lamps, glass painting, clay and tote bags. From ₹600/person, materials included.",
         'url': 'https://kraftykinni.in/blog/christmas-art-workshop-corporate-schools-delhi-ncr',
         'datePublished': '2026-11-30',
-        'dateModified': '2026-11-30',
+        'dateModified': '2026-12-01',
         'author': { '@type': 'Person', 'name': 'Shramita Govil', 'url': 'https://kraftykinni.in/about' },
         'publisher': { '@type': 'Organization', 'name': 'Kraftykinni', 'url': 'https://kraftykinni.in', 'logo': { '@type': 'ImageObject', 'url': 'https://cdn.kraftykinni.in/logo.jpeg' } },
         'mainEntityOfPage': { '@type': 'WebPage', '@id': 'https://kraftykinni.in/blog/christmas-art-workshop-corporate-schools-delhi-ncr' },
@@ -3309,7 +3309,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <ul><li>Bottle Lamp Art: a hand-painted glass bottle lamp with fairy lights (1.5–2 hours)</li><li>Glass Painting: a hand-painted frame, bottle or panel with translucent designs (1.5–2 hours)</li><li>Clay Art: a hand-built air-dry clay piece (1.5–2 hours)</li><li>Tote Bag Painting: a hand-painted cotton tote (1.5–2 hours)</li><li>MDF Fridge Magnets: a set of hand-painted magnets (1.5–2 hours)</li></ul>
       <h2>Pricing and Group Sizes</h2>
       <p>Pricing is ₹800 per person for groups of 20–50, ₹700 for 50–100 and ₹600 for 100+, all materials included, with no extra venue or logistics charge because the facilitator travels to you. Groups run from 20 to 200+ participants.</p>
-      <p>See the <a href="/corporate-art-workshops">corporate art workshops</a> page for office bookings and the <a href="/school-art-workshops">school art workshops</a> page for schools. You can also read how <a href="/workshops/bottle-lamp-art">Bottle Lamp Art</a> works step by step.</p>
+      <p>See the <a href="/corporate-art-workshops">corporate art workshops</a> page for office bookings and the <a href="/school-art-workshops">school art workshops</a> page for schools. You can also read how <a href="/workshops/bottle-lamp-art">Bottle Lamp Art</a> works step by step. For nine more festive craft ideas, including painted caps, totes, tealight jars and fridge magnets, see our <a href="/blog/christmas-craft-workshop-ideas-delhi-ncr">Christmas craft workshop ideas</a>.</p>
       <h2>How to Book for Christmas</h2>
       <p>Kraftykinni recommends a minimum of 7 days' advance notice for all bookings, and 2 to 3 weeks for dates close to Christmas because December calendars fill quickly.</p>
       <p>WhatsApp <strong>+91 9599622210</strong> with your location (Delhi, Gurgaon or Noida), group size, preferred date and format. We confirm within 24 hours.</p>
@@ -3322,6 +3322,121 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p>Pricing is ₹800 per person for groups of 20–50, ₹700 for 50–100 and ₹600 for 100+, all materials included.</p>
       <h3>Can Kraftykinni run a Christmas workshop at a school?</h3>
       <p>Yes. Kraftykinni runs workshops at schools across Delhi, Gurgaon and Noida, with the facilitator bringing all materials and handling setup and cleanup.</p>
+    `,
+  },
+
+  {
+    path: '/blog/christmas-craft-workshop-ideas-delhi-ncr',
+    title: "Christmas Craft Workshop Ideas Delhi NCR | Kraftykinni",
+    description: "9 Christmas craft workshop ideas for Delhi NCR schools, offices and parties: caps, totes, magnets, jars and more. From ₹600/person, materials included.",
+    h1: "9 Christmas Craft Workshop Ideas for Delhi NCR Schools, Offices and Parties",
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        'headline': "9 Christmas Craft Workshop Ideas for Delhi NCR Schools, Offices and Parties",
+        'description': "9 Christmas craft workshop ideas for Delhi NCR schools, offices and parties: caps, totes, magnets, jars and more. From ₹600/person, materials included.",
+        'url': 'https://kraftykinni.in/blog/christmas-craft-workshop-ideas-delhi-ncr',
+        'datePublished': '2026-12-01',
+        'dateModified': '2026-12-01',
+        'image': ['https://cdn.kraftykinni.in/christmas-gnome-fridge-magnet-painting-workshop-delhi-kraftykinni.webp'],
+        'author': { '@type': 'Person', 'name': 'Shramita Govil', 'jobTitle': 'Fevicryl Certified Artist', 'url': 'https://kraftykinni.in/about' },
+        'publisher': { '@type': 'Organization', 'name': 'Kraftykinni', 'url': 'https://kraftykinni.in', 'logo': { '@type': 'ImageObject', 'url': 'https://cdn.kraftykinni.in/logo.jpeg' } },
+        'mainEntityOfPage': { '@type': 'WebPage', '@id': 'https://kraftykinni.in/blog/christmas-craft-workshop-ideas-delhi-ncr' },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        'mainEntity': [
+          { '@type': 'Question', 'name': "What are good Christmas craft activities for kids in Delhi NCR?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Fridge magnets, ornaments and mini canvases suit children well because the pieces are small and finish within a session. Kraftykinni has run fridge magnet sessions for children aged 4 to 7, and runs all workshops for schools and parties in Delhi, Gurgaon and Noida." } },
+          { '@type': 'Question', 'name': "What Christmas workshop ideas work for an office team?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Cap painting, tote bag painting and canvas pouch painting work well for offices because participants use the finished piece after the event. Logos or event themes can be pre-printed on caps and totes before the session." } },
+          { '@type': 'Question', 'name': "How much does a Christmas craft workshop cost in Delhi NCR?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Kraftykinni charges ₹800 per person for groups of 20 to 50, ₹700 for 50 to 100 and ₹600 for 100 or more, with all materials included." } },
+          { '@type': 'Question', 'name': "How early should I book a Christmas workshop?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Book at least 7 days ahead, and 2 to 3 weeks ahead for dates close to Christmas, which falls on Friday 25 December in 2026. A 50% deposit confirms the date." } },
+          { '@type': 'Question', 'name': "Do participants need art experience for a Christmas craft workshop?", 'acceptedAnswer': { '@type': 'Answer', 'text': "No. Stencils are available for guided designs, and the facilitator helps anyone who prefers to paint freehand." } },
+          { '@type': 'Question', 'name': "How long does a Christmas craft workshop take?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Sessions run 1.5 to 2 hours. Fabric paint dries within 15 to 20 minutes, so fabric pieces such as caps, totes and pouches are ready to take home by the end of the session." } },
+          { '@type': 'Question', 'name': "Can Kraftykinni run a Christmas workshop at a school, office or home?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Yes. The facilitator travels to your venue in Delhi, Gurgaon or Noida, brings all materials, runs the session and handles setup and cleanup." } },
+          { '@type': 'Question', 'name': "Can the designs be personalised with names or a company logo?", 'acceptedAnswer': { '@type': 'Answer', 'text': "Yes. Names can be added to pieces such as fridge magnets, and company logos or event branding can be pre-printed on caps and tote bags before the session." } }
+        ],
+      },
+    ],
+    bodyContent: `<h1>9 Christmas Craft Workshop Ideas for Delhi NCR Schools, Offices and Parties</h1>
+      <p>Christmas Day falls on Friday 25 December in 2026, which leaves schools, offices and families a little under four weeks to plan something beyond food and music. Kraftykinni's Christmas craft workshops in Delhi NCR give every participant a festive piece to make and take home: painted caps, tote bags, canvas pouches, fridge magnets, tealight jars and more. <a href="/about">Shramita Govil</a>, a Fevicryl Certified Artist, brings all materials and runs the session at your venue in Delhi, Gurgaon or Noida.</p>
+      <p>This guide covers nine Christmas craft ideas, what each one involves, which groups it suits and what it costs. Pricing starts at ₹600 per person with all materials included.</p>
+      <h2>Which Christmas Craft Suits Which Group?</h2>
+      <p>Use these pairings as a starting point. Any craft can be adapted to a different group, so message us if your group does not fit neatly into one line.</p>
+      <ul><li><strong>Younger children (ages 4 to 7):</strong> fridge magnets. Kraftykinni has run magnet sessions for this age group.</li><li><strong>Older children and teens:</strong> mini canvases, jar painting and candle decoration, which reward more detailed work.</li><li><strong>Office teams and year-end parties:</strong> caps, tote bags and canvas pouches, which people keep using after the event.</li><li><strong>School classes:</strong> fridge magnets, ornaments or mini canvases, small pieces that fit a single class period.</li><li><strong>Family and private gatherings:</strong> candle decoration, jar painting and handkerchiefs, which double as gifts.</li></ul>
+      <h2>1. Christmas Fridge Magnet Painting</h2>
+      <p>Each participant paints a small square magnet with a festive character, "Merry Christmas" lettering and a name. The magnets pictured show a gnome in a Santa-style hat, dotted snow, snowflakes and a small flower with leaves.</p>
+      <p>Magnets suit tight schedules because the pieces are small. The <a href="/workshops/mdf-fridge-magnet">MDF Fridge Magnet workshop</a> can be completed in as little as one hour for a simpler design, and a name on each magnet makes it easy to hand out as a class keepsake or return gift.</p>
+      <ul><li><strong>You make:</strong> a set of two to three painted fridge magnets</li><li><strong>Best for:</strong> school classes, children's parties and short office sessions</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-gnome-fridge-magnet-painting-workshop-delhi-kraftykinni.webp" alt="Christmas gnome fridge magnets with Merry Christmas lettering, names and snowflake details by Kraftykinni, Delhi NCR" width="717" height="880" loading="lazy" /><figcaption>Christmas gnome fridge magnets personalised with names.</figcaption></figure>
+      <h2>2. Christmas Cap Painting</h2>
+      <p>Participants paint a plain cotton cap with fabric colours and fine brushes. Christmas motifs that translate well to a cap include a Santa hat, a checked bow, snowflakes and small hearts, as in the design idea shown.</p>
+      <p>The <a href="/workshops/cap-painting">Cap Painting workshop</a> runs 1.5 to 2 hours. Fabric paint dries within 15 to 20 minutes, so the cap is wearable before the session ends. Offices can pre-print a logo or event theme on the caps, and participants then add their own painted designs.</p>
+      <ul><li><strong>You make:</strong> a hand-painted cotton cap</li><li><strong>Best for:</strong> office year-end events, college fests and gifting sessions</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-cap-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas cap painting design idea: white cap with a Santa hat, red checked bow and snowflakes" width="736" height="736" loading="lazy" /><figcaption>Design idea: a Santa hat, checked bow and snowflakes on a white cap.</figcaption></figure>
+      <h2>3. Christmas Tote Bag Painting</h2>
+      <p>Each person paints a cotton tote with fabric colours and stencils. A simple layout works best for first-time painters. The design idea shown uses reindeer antlers, a red nose and "Merry Christmas" lettering, so the lettering carries the design and the rest is two simple shapes.</p>
+      <p>The <a href="/workshops/tote-bag-painting">Tote Bag Painting workshop</a> suits year-end parties because the finished bag is reusable. Stencils are available for anyone who prefers a guided design.</p>
+      <ul><li><strong>You make:</strong> a hand-painted cotton tote bag</li><li><strong>Best for:</strong> office teams, school events and gifting</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-tote-bag-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas tote bag painting design idea: reindeer antlers, red nose and Merry Christmas lettering on a cotton tote" width="736" height="1104" loading="lazy" /><figcaption>Design idea: reindeer antlers, a red nose and festive lettering.</figcaption></figure>
+      <p>For younger children, a ready-printed outline to colour in is another option. The design idea shown is a tote with a Santa and gift outline and a "hohoho" line, filled in with a small set of paints and a brush.</p>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-santa-tote-bag-painting-kit-delhi-ncr-kraftykinni.webp" alt="Christmas tote bag design idea: Santa and gift outline to colour in, shown with a small paint set and brush" width="502" height="627" loading="lazy" /><figcaption>Design idea: a Santa outline tote to colour in, with paints and a brush.</figcaption></figure>
+      <h2>4. Christmas Canvas Pouch Painting</h2>
+      <p>A canvas pouch is compact, so the activity rewards neat, detailed work. The six layouts in the design idea shown follow one formula: "Merry Christmas" lettering in two colours plus a single festive motif, such as a Santa hat, antlers, a tree or holly.</p>
+      <p>The <a href="/workshops/canvas-pouch">Canvas Pouch Painting workshop</a> uses fabric paints, fine brushes and stencils. The finished pouch works for stationery, makeup or small accessories.</p>
+      <ul><li><strong>You make:</strong> a hand-painted canvas pouch</li><li><strong>Best for:</strong> corporate gifting, school sessions and small private parties</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-canvas-pouch-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Six Christmas canvas pouch painting design ideas with Merry Christmas lettering, Santa hats, antlers, a tree and holly" width="736" height="980" loading="lazy" /><figcaption>Design ideas: six Merry Christmas lettering layouts for a pouch.</figcaption></figure>
+      <h2>5. Christmas Mini Canvas Painting</h2>
+      <p>Small canvases suit a quieter, more concentrated session. The design idea shown puts a snowman face on each canvas, varied by background (a night sky with snow dots, deep red with gold dots and a star) and by hat, scarf and nose. Simple shapes, mostly a white circle plus a few details, keep it approachable for beginners.</p>
+      <p>Because each canvas is small, a group can paint different characters and display them together. If your group leans towards adults, see our guide to a <a href="/blog/painting-workshop-for-adults-delhi-ncr-groups">painting workshop for adults in Delhi NCR</a>.</p>
+      <ul><li><strong>You make:</strong> a small painted canvas with a Christmas character</li><li><strong>Best for:</strong> older children, adult hobbyists and family gatherings</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-mini-canvas-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas mini canvas painting design idea: three snowman faces painted on small canvases displayed on tabletop easels" width="736" height="552" loading="lazy" /><figcaption>Design idea: three snowman faces on mini canvases.</figcaption></figure>
+      <h2>6. Christmas Jar Painting With a Tealight</h2>
+      <p>Participants paint a small glass jar into a winter scene: white snowy hills along the base, tiny pine trees and a scatter of snow dots. A tealight placed inside lights the scene from within, much like a snow globe.</p>
+      <p>The method draws on the <a href="/workshops/glass-painting">Glass Painting workshop</a>, which uses outliner pens for fine lines and glass paints for fills.</p>
+      <ul><li><strong>You make:</strong> a hand-painted glass jar with a snowy tree scene</li><li><strong>Best for:</strong> older children, teens and adults, and as a gift</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-jar-painting-tealight-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas jar painting design idea: glass jar painted with snowy hills and pine trees holding a lit tealight" width="736" height="981" loading="lazy" /><figcaption>Design idea: snowy hills and pine trees on a glass jar.</figcaption></figure>
+      <h2>7. Christmas Candle Decoration</h2>
+      <p>Plain white candles are the base. Participants decorate them with acrylic colours and fine brushes, adding small hand-painted motifs. Festive options include Christmas trees, stars, berries, cherries, flowers and scattered dots. The example shown is a row of white taper candles, each with a different pattern, so no two look alike.</p>
+      <p>Decorated candles make a table centrepiece or a gift. If you want a Christmas-only palette of red, green and gold, tell us when you enquire and we will plan the colours around it.</p>
+      <ul><li><strong>You make:</strong> hand-painted candles, decorated with acrylic colours</li><li><strong>Best for:</strong> family and private gatherings, friends' get-togethers and gifting</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-candle-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas candle decoration design idea: white taper candles hand-painted with cherries, trees, flowers and dots" width="1074" height="1317" loading="lazy" /><figcaption>Design idea: white taper candles painted with trees, cherries, flowers and dots.</figcaption></figure>
+      <h2>8. Christmas Handkerchief Painting and Customising</h2>
+      <p>A plain white cotton handkerchief becomes a gift when it carries a hand-painted holly sprig or a name. The design idea shown is a set of hand-painted floral handkerchiefs, each a single sprig or bloom. The same single-motif approach suits holly leaves with red berries, with a name added in red or green.</p>
+      <p>Because each handkerchief carries one simple motif, it suits beginners and works as a gift for family or colleagues.</p>
+      <ul><li><strong>You make:</strong> a hand-painted or name-customised handkerchief</li><li><strong>Best for:</strong> family gifting, office gift exchanges and private gatherings</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-handkerchief-painting-workshop-delhi-ncr-kraftykinni.webp" alt="Hand-painted floral handkerchiefs shown as a design idea for Christmas handkerchief painting with holly and names" width="736" height="981" loading="lazy" /><figcaption>Design idea: single-motif hand-painted handkerchiefs.</figcaption></figure>
+      <p>Names work well too. The example shown pairs a holly sprig with a name in red on a white handkerchief; in the workshop the name is painted with fabric colours.</p>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-name-handkerchief-customisation-delhi-ncr-kraftykinni.webp" alt="Christmas handkerchief design idea: white handkerchief with a green holly sprig, red berries and a name in red" width="736" height="736" loading="lazy" /><figcaption>Design idea: a holly sprig with a name on a white handkerchief.</figcaption></figure>
+      <h2>9. Christmas Ornament Making</h2>
+      <p>Round ornaments with character faces suit a tree or a classroom display. The design idea shown has Santa, a snowman, an elf, a reindeer, a penguin and a polar bear, each tied with a ribbon. Every face is built from a few simple shapes, so children can repeat the method and give each character their own look.</p>
+      <p>Each child can make a few characters to hang at home or give to relatives.</p>
+      <ul><li><strong>You make:</strong> a set of round character ornaments tied with ribbon</li><li><strong>Best for:</strong> school classes, children's parties and family gatherings</li></ul>
+      <figure><img src="https://cdn.kraftykinni.in/christmas-ornament-making-workshop-delhi-ncr-kraftykinni.webp" alt="Christmas ornament making design idea: round ornaments with Santa, snowman, elf, reindeer, penguin and polar bear faces tied with ribbon" width="736" height="864" loading="lazy" /><figcaption>Design idea: round character ornaments tied with ribbon.</figcaption></figure>
+      <h2>How Long Do Christmas Craft Workshops Take and What Do They Cost?</h2>
+      <p>Kraftykinni sessions run 1.5 to 2 hours, and simpler designs such as fridge magnets can be shorter. Pricing is ₹800 per person for groups of 20 to 50, ₹700 for 50 to 100 and ₹600 for 100 or more, with all materials included. Groups run from 20 to 200+ participants, and there is no extra venue or logistics charge because the facilitator travels to you.</p>
+      <p>For office bookings see our <a href="/corporate-art-workshops">corporate art workshops</a> page, for classes see <a href="/school-art-workshops">school art workshops</a>, and for birthdays and family gatherings see <a href="/private-art-workshops">private art workshops</a>. For a shorter overview aimed at offices and schools, read our <a href="/blog/christmas-art-workshop-corporate-schools-delhi-ncr">Christmas art workshop ideas</a>.</p>
+      <h2>How to Book a Christmas Craft Workshop in Delhi, Gurgaon or Noida</h2>
+      <p>Book at least 7 days ahead, and 2 to 3 weeks ahead for dates close to 25 December, because December calendars fill quickly. A 50% deposit confirms your date.</p>
+      <p>WhatsApp <strong>+91 9599622210</strong> with your location (<a href="/workshops-in-delhi">Delhi</a>, <a href="/workshops-in-gurgaon">Gurgaon</a> or <a href="/workshops-in-noida">Noida</a>), group size, preferred date and the craft you have in mind. We confirm within 24 hours.</p>
+      <h2>Frequently Asked Questions</h2>
+      <h3>What are good Christmas craft activities for kids in Delhi NCR?</h3>
+      <p>Fridge magnets, ornaments and mini canvases suit children well because the pieces are small and finish within a session. Kraftykinni has run fridge magnet sessions for children aged 4 to 7, and runs all workshops for schools and parties in Delhi, Gurgaon and Noida.</p>
+      <h3>What Christmas workshop ideas work for an office team?</h3>
+      <p>Cap painting, tote bag painting and canvas pouch painting work well for offices because participants use the finished piece after the event. Logos or event themes can be pre-printed on caps and totes before the session.</p>
+      <h3>How much does a Christmas craft workshop cost in Delhi NCR?</h3>
+      <p>Kraftykinni charges ₹800 per person for groups of 20 to 50, ₹700 for 50 to 100 and ₹600 for 100 or more, with all materials included.</p>
+      <h3>How early should I book a Christmas workshop?</h3>
+      <p>Book at least 7 days ahead, and 2 to 3 weeks ahead for dates close to Christmas, which falls on Friday 25 December in 2026. A 50% deposit confirms the date.</p>
+      <h3>Do participants need art experience for a Christmas craft workshop?</h3>
+      <p>No. Stencils are available for guided designs, and the facilitator helps anyone who prefers to paint freehand.</p>
+      <h3>How long does a Christmas craft workshop take?</h3>
+      <p>Sessions run 1.5 to 2 hours. Fabric paint dries within 15 to 20 minutes, so fabric pieces such as caps, totes and pouches are ready to take home by the end of the session.</p>
+      <h3>Can Kraftykinni run a Christmas workshop at a school, office or home?</h3>
+      <p>Yes. The facilitator travels to your venue in Delhi, Gurgaon or Noida, brings all materials, runs the session and handles setup and cleanup.</p>
+      <h3>Can the designs be personalised with names or a company logo?</h3>
+      <p>Yes. Names can be added to pieces such as fridge magnets, and company logos or event branding can be pre-printed on caps and tote bags before the session.</p>
     `,
   },
 
@@ -4012,6 +4127,7 @@ const sitemapEntries = [
   { loc: '/blog/childrens-day-art-workshop-gurgaon-kia-showroom', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/block-printing-tote-bag-workshop-british-high-commission', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/christmas-art-workshop-corporate-schools-delhi-ncr', priority: '0.8', changefreq: 'yearly' },
+  { loc: '/blog/christmas-craft-workshop-ideas-delhi-ncr', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/lohri-celebration-art-workshop-corporate-delhi-ncr', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/republic-day-art-workshop-schools-delhi-ncr', priority: '0.8', changefreq: 'yearly' },
 ];
