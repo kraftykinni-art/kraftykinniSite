@@ -3107,6 +3107,9 @@ const allBlogPosts: BlogPost[] = [
     sections: [
       {
         body: `Christmas on 25 December falls on a Friday in 2026, which puts the build-up in the last weeks of the year, when offices wind down and schools hold their winter celebrations. A guided art workshop turns that moment into a hands-on activity where everyone leaves with a piece they made themselves.\n\nKraftykinni runs these sessions at offices and schools across Delhi, Gurgaon and Noida. The facilitator brings all materials, sets up, runs the session and handles cleanup.`,
+        image: "https://cdn.kraftykinni.in/christmas-gnome-fridge-magnet-painting-workshop-delhi-kraftykinni.webp",
+        imageAlt: "Christmas gnome fridge magnets with Merry Christmas lettering and names by Kraftykinni, Delhi NCR",
+        imageCaption: "Christmas gnome fridge magnets personalised with names.",
       },
       {
         heading: "Why an Art Workshop Fits a Year-End Celebration",
@@ -3123,6 +3126,18 @@ const allBlogPosts: BlogPost[] = [
           "MDF Fridge Magnets: a set of hand-painted magnets (1.5–2 hours)",
         ],
         listType: 'ul',
+      },
+      {
+        body: `For a team that wants something wearable or useful, a painted tote is a safe pick: the lettering carries the design, so first-time painters get a good result.`,
+        image: "https://cdn.kraftykinni.in/christmas-tote-bag-painting-workshop-delhi-ncr-kraftykinni.webp",
+        imageAlt: "Christmas tote bag painting design idea: reindeer antlers, red nose and Merry Christmas lettering on a cotton tote",
+        imageCaption: "Design idea: reindeer antlers, a red nose and festive lettering.",
+      },
+      {
+        body: `For a calmer session, glass painting suits a small jar: snowy hills, tiny pine trees and a tealight inside.`,
+        image: "https://cdn.kraftykinni.in/christmas-jar-painting-tealight-workshop-delhi-ncr-kraftykinni.webp",
+        imageAlt: "Christmas glass jar painting design idea: snowy hills and pine trees around a lit tealight",
+        imageCaption: "Design idea: snowy hills and pine trees on a glass jar.",
       },
       {
         heading: "Pricing and Group Sizes",
