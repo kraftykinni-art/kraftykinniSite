@@ -35,3 +35,10 @@ export const BLOCK_PRINTING_GUIDE = {
 export function isGuideLive(url: string): boolean {
   return url.startsWith('https://');
 }
+
+// Adds UTM tags so Gumroad analytics can show which button a visitor came from.
+// The clean product URL (G.gumroadUrl) is still used in the Product schema.
+export function guideBuyUrl(url: string, where: string): string {
+  const sep = url.includes('?') ? '&' : '?';
+  return `${url}${sep}utm_source=kraftykinni.in&utm_medium=website&utm_campaign=block-printing-guide&utm_content=${encodeURIComponent(where)}`;
+}

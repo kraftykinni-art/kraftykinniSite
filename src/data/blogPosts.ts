@@ -869,7 +869,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         heading: 'Book a Private Block Printing Workshop in Delhi NCR',
-        body: `Kraftykinni runs private block printing sessions across Delhi, Gurgaon, and Noida — for families, small groups, and larger private events alike. Larger private group bookings (10+ participants) start at ₹600–₹800 per person, all materials included. For a smaller or custom session — a hotel room, a couple, a parent and child — WhatsApp us directly with your dates and group size and we'll work out a session that fits.\n\nAll sessions are led by Shramita Govil, Fevicryl Certified Artist. [Read more about Shramita and her work here](/about).\n\nTo book or check availability, WhatsApp **+91 9599622210** with your dates, location, and group size. Minimum 7 days' notice is recommended, more if your travel dates are fixed and flexibility is limited.`,
+        body: `Kraftykinni runs private block printing sessions across Delhi, Gurgaon, and Noida — for families, small groups, and larger private events alike. Larger private group bookings (10+ participants) start at ₹600–₹800 per person, all materials included. For a smaller or custom session — a hotel room, a couple, a parent and child — WhatsApp us directly with your dates and group size and we'll work out a session that fits.\n\nAll sessions are led by Shramita Govil, Fevicryl Certified Artist. [Read more about Shramita and her work here](/about).\n\nTo book or check availability, WhatsApp **+91 9599622210** with your dates, location, and group size. Minimum 7 days' notice is recommended, more if your travel dates are fixed and flexibility is limited.\n\nTo try the technique at home first, there is a [29-page beginner PDF guide to block printing at home](/block-printing-guide).`,
       },
     ],
     faq: [
@@ -2831,7 +2831,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         heading: "Book a Block Printing Workshop",
-        body: `To check availability, WhatsApp **+91 9599622210** with your group size, location, preferred date and which fabric item you would like to print. You can also read more about [Shramita Govil and Kraftykinni](/about).`,
+        body: `To check availability, WhatsApp **+91 9599622210** with your group size, location, preferred date and which fabric item you would like to print. You can also read more about [Shramita Govil and Kraftykinni](/about).\n\nTo try the technique at home first, there is a [29-page beginner PDF guide to block printing at home](/block-printing-guide).`,
       },
     ],
     faq: [

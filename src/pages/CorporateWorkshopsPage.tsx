@@ -39,13 +39,36 @@ const corporateFaqs = [
   { q: 'Which activity works best for corporate team building?', a: 'Lippan Art, Mandala Art, and Boho Canvas are our most requested for corporate groups. Tie & Dye works brilliantly for outdoor or high-energy events. We always recommend based on your group size, event tone, and duration available.' },
   { q: 'Can you incorporate our company branding or colours?', a: 'Absolutely. Tote Bag Painting and Canvas Pouch are particularly popular as branded gifting workshops. We can work with your brand palette and theme across most activities.' },
   { q: 'Do you conduct workshops on weekends or at off-site venues?', a: 'Yes — we conduct workshops any day of the week including weekends, at your office, a rented venue, hotel banquet hall, or outdoor space. We only need tables and chairs.' },
+  { q: 'How much does a corporate art workshop cost in Delhi NCR?', a: 'Pricing is ₹800 per person for groups of 20 to 50, ₹700 per person for 50 to 100, and ₹600 per person for 100 or more. All art materials are included.' },
+  { q: 'How long does a corporate art workshop take?', a: 'Most activities run 1.5 to 2 hours. Rock Painting is shorter at 1 to 1.5 hours, and Lippan Art and Wall Rope Art run 2 to 2.5 hours.' },
+  { q: 'Do you run online corporate workshops for distributed teams?', a: 'Yes. Kraftykinni ships the materials kit to participants across India and facilitates the session live online.' },
+];
+
+const activityGuide: { need: string; note?: string; picks: { id: string; label: string }[] }[] = [
+  { need: 'Most requested by corporate groups', picks: [{ id: 'lippan-art', label: 'Lippan Art' }, { id: 'mandala-art', label: 'Mandala Art' }, { id: 'boho-canvas', label: 'Boho Canvas' }] },
+  { need: 'Teams nervous about drawing', note: 'There is nothing to draw, only layers to build, so first-timers join in without worry.', picks: [{ id: 'texture-art', label: 'Texture Art' }] },
+  { need: 'Outdoor or high-energy events', picks: [{ id: 'tie-and-dye', label: 'Tie & Dye' }] },
+  { need: 'Branded gifting', note: 'Worked around your brand palette and theme.', picks: [{ id: 'tote-bag-painting', label: 'Tote Bag Painting' }, { id: 'canvas-pouch', label: 'Canvas Pouch Painting' }] },
+  { need: 'A shorter slot', note: 'Runs 1 to 1.5 hours, the shortest activity we offer.', picks: [{ id: 'rock-painting', label: 'Rock Painting' }] },
+  { need: 'A longer, deeper session (2 to 2.5 hours)', picks: [{ id: 'lippan-art', label: 'Lippan Art' }, { id: 'wall-rope-art', label: 'Wall Rope Art' }, { id: 'clay-mirror-art', label: 'Clay Mirror Art' }] },
+];
+
+const eventIdeas = [
+  { slug: 'corporate-art-workshops-delhi-ncr-guide', label: 'Corporate art workshops in Delhi NCR: formats, cost and booking guide' },
+  { slug: 'best-corporate-team-building-activities-gurgaon-2026', label: 'Best corporate team building activities in Gurgaon 2026' },
+  { slug: 'team-building-activities-noida-2026', label: 'Team building activities in Noida 2026' },
+  { slug: 'corporate-diwali-celebration-ideas-delhi-ncr', label: 'Corporate Diwali celebration ideas for Delhi NCR' },
+  { slug: 'christmas-art-workshop-corporate-schools-delhi-ncr', label: 'Christmas art workshop ideas for offices and schools' },
+  { slug: 'world-mental-health-day-art-workshop-delhi-ncr', label: 'World Mental Health Day art workshops for teams' },
+  { slug: 'dot-mandala-art-corporate-workshop-noida', label: 'Dot mandala art at a Noida corporate office' },
+  { slug: 'clay-trinket-painting-workshop-cars24-gurgaon', label: 'Clay trinket painting workshop at Cars24 Gurgaon' },
 ];
 
 export default function CorporateWorkshopsPage() {
   const bookNow = useBookNow();
 
-  const title = 'Corporate Art Workshops Delhi NCR | From ₹600 | Kraftykinni';
-  const description = 'Guided art workshops for teams of 20–200+. Lippan, Tie & Dye, Mandala + 10 more. Zero logistics — we bring everything. Delhi, Gurgaon, Noida.';
+  const title = 'Corporate Workshops Delhi NCR | Team Building | Kraftykinni';
+  const description = 'Corporate art workshops for teams of 20–200+ in Delhi, Gurgaon and Noida. All materials included, from ₹600/person. Get a quote for your team event.';
   const canonical = 'https://kraftykinni.in/corporate-art-workshops';
 
   return (
@@ -114,7 +137,7 @@ export default function CorporateWorkshopsPage() {
                   <span className="text-xs font-bold uppercase tracking-widest text-brand-charcoal">Fevicryl Certified Artist · Delhi NCR</span>
                 </div>
                 <h1 className="font-serif text-5xl md:text-6xl font-bold text-brand-slate leading-tight mb-6">
-                  Corporate Art Workshops <br /><span className="text-brand-pink italic">Your Team Will Remember</span>
+                  Corporate Art Workshops in Delhi NCR <br /><span className="text-brand-pink italic">Your Team Will Remember</span>
                 </h1>
                 <p className="text-lg text-gray-600 font-light leading-relaxed mb-4">
                   Hands-on, guided creative sessions for corporate teams of 20 to 200+ across Delhi, Gurgaon and Noida. Every participant creates something real — and takes it home.
@@ -140,7 +163,7 @@ export default function CorporateWorkshopsPage() {
                   { icon: <Users size={22} />, num: '1500+', label: 'Participants trained' },
                   { icon: <Award size={22} />, num: '50+', label: 'Workshops conducted' },
                   { icon: <IndianRupee size={22} />, num: '₹600', label: 'Starting per person' },
-                  { icon: <Clock size={22} />, num: '13', label: 'Signature activities' },
+                  { icon: <Clock size={22} />, num: String(workshopsData.length), label: 'Signature activities' },
                 ].map((s, i) => (
                   <div key={i} className="flex flex-col items-center justify-center p-8 bg-white rounded-2xl border border-gray-100 shadow-sm text-center">
                     <div className="w-12 h-12 bg-brand-offwhite rounded-full flex items-center justify-center text-brand-pink shadow-sm mb-3">{s.icon}</div>
@@ -204,6 +227,33 @@ export default function CorporateWorkshopsPage() {
           </div>
         </section>
 
+        {/* Choose by what the event needs. Mirrors the noscript block in scripts/prerender.mjs. */}
+        <section className="py-24 bg-white">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-12">
+              <h2 className="font-serif text-4xl font-bold text-brand-slate mb-4">
+                Choose an Activity by <span className="text-brand-pink italic">What Your Event Needs</span>
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {activityGuide.map((row) => (
+                <div key={row.need} className="p-6 bg-brand-offwhite rounded-2xl border border-gray-100 shadow-sm">
+                  <h3 className="font-serif text-lg font-bold text-brand-slate mb-3">{row.need}</h3>
+                  <div className="flex flex-wrap gap-2 mb-3">
+                    {row.picks.map((pick) => (
+                      <Link key={pick.id} to={`/workshops/${pick.id}`}
+                        className="px-4 py-2 bg-white hover:bg-brand-pink/10 text-brand-charcoal hover:text-brand-pink border border-gray-200 rounded-full text-sm font-medium transition-colors">
+                        {pick.label}
+                      </Link>
+                    ))}
+                  </div>
+                  {row.note && <p className="text-sm text-gray-600 font-light leading-relaxed">{row.note}</p>}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Logistics */}
         <section className="py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -236,6 +286,24 @@ export default function CorporateWorkshopsPage() {
                 <CaseStudyCard key={study.id} study={study} />
               ))}
             </div>
+          </div>
+        </section>
+
+        {/* Corporate event ideas and real sessions: links to existing blog posts. Mirrors scripts/prerender.mjs. */}
+        <section className="py-16 bg-white">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-serif text-3xl font-bold text-brand-slate mb-8 text-center">
+              Corporate Event Ideas <span className="text-brand-pink italic">and Real Sessions</span>
+            </h2>
+            <ul className="space-y-3">
+              {eventIdeas.map((item) => (
+                <li key={item.slug}>
+                  <Link to={`/blog/${item.slug}`} className="text-brand-charcoal hover:text-brand-pink underline underline-offset-4 decoration-gray-300 hover:decoration-brand-pink transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

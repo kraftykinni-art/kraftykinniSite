@@ -4,7 +4,7 @@ import { ArrowRight, Download, BookOpen, Check } from 'lucide-react';
 import ContactFooter from '../components/ContactFooter';
 import { useBookNow } from '../hooks/useBookNow';
 import { trackGuideClick } from '../utils/analytics';
-import { BLOCK_PRINTING_GUIDE as G, isGuideLive } from '../data/guides';
+import { BLOCK_PRINTING_GUIDE as G, isGuideLive, guideBuyUrl } from '../data/guides';
 
 const PAGE_URL = 'https://kraftykinni.in/block-printing-guide';
 const TITLE = 'Block Printing at Home: Beginner PDF Guide | Kraftykinni';
@@ -101,9 +101,9 @@ export default function BlockPrintingGuidePage() {
   const BuyButton = ({ where, className = '' }: { where: string; className?: string }) =>
     live ? (
       <a
-        href={G.gumroadUrl}
+        href={guideBuyUrl(G.gumroadUrl, where)}
         target="_blank"
-        rel="noopener noreferrer"
+        rel="noopener"
         onClick={() => onBuy(where)}
         className={`inline-flex items-center justify-center gap-2 bg-brand-pink hover:bg-brand-pink-light text-white px-8 py-4 rounded-full text-base font-medium transition-all hover:shadow-lg hover:-translate-y-1 ${className}`}
       >

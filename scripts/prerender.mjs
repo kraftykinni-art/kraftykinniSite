@@ -507,8 +507,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
     path: '/corporate-art-workshops',
     // Updated title: was getting 12 impressions, 0 clicks at position 2.4
     // Added pricing + social proof to compete with local-pack displacing clicks
-    title: 'Corporate Art Workshops Delhi NCR | From ₹600 | Kraftykinni',
-    description: 'Guided art workshops for teams of 20–200+. Lippan, Tie & Dye, Mandala + 10 more. Zero logistics — we bring everything. Delhi, Gurgaon, Noida.',
+    title: 'Corporate Workshops Delhi NCR | Team Building | Kraftykinni',
+    description: 'Corporate art workshops for teams of 20–200+ in Delhi, Gurgaon and Noida. All materials included, from ₹600/person. Get a quote for your team event.',
     ogImage: 'https://cdn.kraftykinni.in/og-corporate.jpg',
     h1: 'Corporate Art Workshops in Delhi NCR',
     bodyContent: `
@@ -524,12 +524,38 @@ City: Delhi / Gurgaon / Noida</code></pre>
       </ul>
       <h2>${TOTAL_WORKSHOPS} Signature Workshop Activities</h2>
       <p>Lippan Art, Mandala Art, Tie and Dye, Boho Canvas Art, Bottle Lamp Art, Block Printing, Clay Art, Glass Painting, Texture Art, Tote Bag Painting, Trinket Tray Painting, MDF Fridge Magnet, Canvas Pouch Painting.</p>
+      <h2>Choose an Activity by What Your Event Needs</h2>
+      <ul>
+        <li><strong>Most requested by corporate groups:</strong> <a href="/workshops/lippan-art">Lippan Art</a>, <a href="/workshops/mandala-art">Mandala Art</a> and <a href="/workshops/boho-canvas">Boho Canvas</a>.</li>
+        <li><strong>Teams nervous about drawing:</strong> <a href="/workshops/texture-art">Texture Art</a>. There is nothing to draw, only layers to build, so first-timers join in without worry.</li>
+        <li><strong>Outdoor or high-energy events:</strong> <a href="/workshops/tie-and-dye">Tie &amp; Dye</a>.</li>
+        <li><strong>Branded gifting:</strong> <a href="/workshops/tote-bag-painting">Tote Bag Painting</a> and <a href="/workshops/canvas-pouch">Canvas Pouch Painting</a>, worked around your brand palette and theme.</li>
+        <li><strong>A shorter slot:</strong> <a href="/workshops/rock-painting">Rock Painting</a> runs 1 to 1.5 hours, the shortest activity we offer.</li>
+        <li><strong>A longer, deeper session (2 to 2.5 hours):</strong> <a href="/workshops/lippan-art">Lippan Art</a>, <a href="/workshops/wall-rope-art">Wall Rope Art</a> and <a href="/workshops/clay-mirror-art">Clay Mirror Art</a>.</li>
+      </ul>
       <h2>Logistics</h2>
       <p>Group size: 20 to 200+ participants. Location: Delhi, Gurgaon, Noida, and online pan-India. All art supplies provided by Kraftykinni. Your venue needs only tables and chairs. Duration: 1.5 to 2.5 hours depending on activity. Minimum 7 days booking notice required with 50% deposit to confirm. Payment via UPI, bank transfer, or cash.</p>
       <h2>Recent Corporate Sessions</h2>
       <p>Real sessions we have run, with the group size, duration and venue.</p>
       ${caseStudiesHtml('corporate')}
+      <h2>Corporate Event Ideas and Real Sessions</h2>
+      <ul>
+        <li><a href="/blog/corporate-art-workshops-delhi-ncr-guide">Corporate art workshops in Delhi NCR: formats, cost and booking guide</a></li>
+        <li><a href="/blog/best-corporate-team-building-activities-gurgaon-2026">Best corporate team building activities in Gurgaon 2026</a></li>
+        <li><a href="/blog/team-building-activities-noida-2026">Team building activities in Noida 2026</a></li>
+        <li><a href="/blog/corporate-diwali-celebration-ideas-delhi-ncr">Corporate Diwali celebration ideas for Delhi NCR</a></li>
+        <li><a href="/blog/christmas-art-workshop-corporate-schools-delhi-ncr">Christmas art workshop ideas for offices and schools</a></li>
+        <li><a href="/blog/world-mental-health-day-art-workshop-delhi-ncr">World Mental Health Day art workshops for teams</a></li>
+        <li><a href="/blog/dot-mandala-art-corporate-workshop-noida">Dot mandala art at a Noida corporate office</a></li>
+        <li><a href="/blog/clay-trinket-painting-workshop-cars24-gurgaon">Clay trinket painting workshop at Cars24 Gurgaon</a></li>
+      </ul>
       <h2>Frequently Asked Questions</h2>
+      <h3>How much does a corporate art workshop cost in Delhi NCR?</h3>
+      <p>Pricing is ₹800 per person for groups of 20 to 50, ₹700 per person for 50 to 100, and ₹600 per person for 100 or more. All art materials are included.</p>
+      <h3>How long does a corporate art workshop take?</h3>
+      <p>Most activities run 1.5 to 2 hours. Rock Painting is shorter at 1 to 1.5 hours, and Lippan Art and Wall Rope Art run 2 to 2.5 hours.</p>
+      <h3>Do you run online corporate workshops for distributed teams?</h3>
+      <p>Yes. Kraftykinni ships the materials kit to participants across India and facilitates the session live online.</p>
       <h3>What makes art workshops better than other corporate team-building activities?</h3>
       <p>Unlike games or quizzes, art workshops produce a physical outcome every participant keeps. The shared creative process builds camaraderie without competition. Participants frequently describe the experience as genuinely therapeutic.</p>
       <h3>Can you handle 100+ participants in a single session?</h3>
@@ -1481,8 +1507,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   },
   {
     path: '/workshops/boho-canvas',
-    title: 'Boho Canvas Workshop Delhi NCR — ₹600/person | Kraftykinni',
-    description: 'Boho Canvas workshop in Delhi NCR: earthy abstract painting, no drawing skills needed. 1.5–2 hours, all materials included. ₹600–₹800/person.',
+    title: 'Boho Art on Canvas: Group Workshop, Delhi NCR | Kraftykinni',
+    description: 'Paint boho art on canvas in a guided group workshop: earthy tones, layered shapes, no drawing skills needed. Delhi, Gurgaon, Noida. From ₹600/person.',
     h1: 'Boho Canvas Art Workshop in Delhi NCR',
     bodyContent: `<h1>Boho Canvas Art Workshop in Delhi NCR</h1><p>Boho Canvas Art combines warm earthy tones, abstract composition, and layered textures into a painting style that looks impressive but requires no drawing skills. Participants learn to blend colours, layer shapes, and create the bohemian aesthetic that has become one of the most popular contemporary art styles for home décor. Each canvas is unique to the person who painted it.</p><p>Materials for the session include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> acrylic colours, the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A finished boho-style canvas painting in earthy, warm tones — ready to hang at home or gift.</p><h2>Who it is for</h2><p>Popular choice for corporate team events, art days at schools and colleges, and private birthday or kitty parties. Duration: 1.5 to 2 hours. All materials included. Pricing from ₹600 per person.</p>${workshopFaqHtml('boho-canvas')}`,
   },
@@ -1540,8 +1566,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   },
   {
     path: '/workshops/texture-art',
-    title: 'Texture Art Workshop Delhi NCR — ₹600/person | Kraftykinni',
-    description: 'Texture Art workshop in Delhi NCR: layered tissue, acrylic paste & paint canvas. Beginner-friendly, 1.5–2 hours, all materials included. From ₹600/person.',
+    title: 'Texture Art Workshop: Tissue Paper, Delhi NCR | Kraftykinni',
+    description: 'Learn texture art with tissue paper, acrylic paste and paint in a guided group workshop. Beginner-friendly, 1.5–2 hours, from ₹600/person in Delhi NCR.',
     h1: 'Texture Art Workshop in Delhi NCR',
     bodyContent: `<h1>Texture Art Workshop in Delhi NCR</h1>
       <p>Texture Art uses layered materials — tissue paper, acrylic paste, fabric scraps, and paint — to build deeply tactile canvases with real physical dimension. Because the process is abstract and exploratory, there is no wrong way to do it, making it ideal for participants who feel intimidated by art. The results consistently surprise people — what begins as a messy layering process resolves into rich, gallery-quality wall art.</p>
@@ -1596,8 +1622,8 @@ City: Delhi / Gurgaon / Noida</code></pre>
   },
   {
     path: '/workshops/wall-rope-art',
-    title: 'Wall Rope Art Workshop Delhi NCR — Boho Décor | Kraftykinni',
-    description: 'Wall Rope Art workshop in Delhi NCR: coil and paint a boho rope wall hanging to take home. ₹600–₹800/person, all materials included.',
+    title: 'Rope Art Workshop Delhi NCR: Wall Hanging | Kraftykinni',
+    description: 'Make rope art in a guided group workshop: coil cotton rope into a wall hanging and paint it with boho motifs. 2–2.5 hours, from ₹600/person, Delhi NCR.',
     ogImage: 'https://cdn.kraftykinni.in/assets/wall-rope-art-opt.webp',
     h1: 'Wall Rope Art Workshop in Delhi NCR',
     bodyContent: `<h1>Wall Rope Art Workshop in Delhi NCR</h1><p>Wall Rope Art is one of our most visually striking workshops — participants coil natural cotton rope into circular forms and paint them with earthy botanical motifs, sunrise scenes, and boho-inspired designs that become show-stopping wall décor. The combination of tactile rope-work and freehand painting makes it uniquely satisfying: part sculpture, part canvas. Every piece is different, and every participant walks away genuinely surprised by what they have created.</p><p>The rope-coiling technique is related to <a href="https://en.wikipedia.org/wiki/Macram%C3%A9" rel="noopener">macramé</a>, a centuries-old knotting craft traditionally used for wall hangings, plant holders, and home décor.</p><h2>What you make</h2><p>A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.</p><h2>Who it is for</h2><p>Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired. Duration: 2 to 2.5 hours. Groups from 20 to 200+. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The two-stage process — coiling then painting — keeps participants engaged for the full session. The coiling phase is meditative and collaborative; the painting phase is expressive and personal. No two finished pieces look the same, which sparks genuine conversation and creative pride across the group.</p><h2>Frequently Asked Questions</h2><h3>What is Wall Rope Art?</h3><p>Wall Rope Art is a craft technique where natural cotton rope is coiled and glued into a circular form, then painted with earthy colours, botanical motifs, and boho-inspired designs. The finished piece is a unique wall hanging that combines the texture of natural rope with hand-painted artwork.</p><h3>Do I need any art experience to participate?</h3><p>No experience is required. Shramita guides participants through the coiling technique and the painting process step by step. The rope provides a natural, forgiving surface to paint on — even participants who consider themselves non-artists consistently produce beautiful results.</p><h3>How long does a Wall Rope Art workshop take?</h3><p>A Wall Rope Art session runs for 2 to 2.5 hours, including a demonstration of the coiling technique, guided painting of botanical and boho motifs, a drying period, and fitting of the jute hanging cord so the piece is ready to display immediately.</p>`,
@@ -2943,6 +2969,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p>Corporate bookings need a minimum of 7 days' notice and a 50% deposit to confirm the date. Private groups of 10 or more can book with a minimum of 5 days' notice through our <a href="/private-art-workshops">private art workshops</a> page.</p>
       <h2>Book a Block Printing Workshop</h2>
       <p>To check availability, WhatsApp <strong>+91 9599622210</strong> with your group size, location, preferred date and which fabric item you would like to print. You can also read more about <a href="/about">Shramita Govil and Kraftykinni</a>.</p>
+      <p>To try the technique at home first, there is a <a href="/block-printing-guide">29-page beginner PDF guide to block printing at home</a>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>What happens in a Block Printing workshop?</h3>
       <p>Participants choose a carved wooden block, load it with fabric colour on a printing pad and stamp a repeat pattern onto fabric, guided by Shramita Govil. The colour is then heat-set so the piece is washable.</p>
