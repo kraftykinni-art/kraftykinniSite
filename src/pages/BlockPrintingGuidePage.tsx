@@ -23,6 +23,19 @@ const inside = [
   'A bonus page on carving your own stamp safely',
 ];
 
+const goodFit = [
+  'You have never block printed and want to start from a plain piece of fabric.',
+  'You want to try the craft at home before deciding on a workshop.',
+  'You want to make a tote bag and a cushion cover.',
+  'You are outside India: the shopping checklist has examples for India and for other countries.',
+];
+
+const notFit = [
+  'You want video lessons. The guide is a text-and-photo PDF with no videos.',
+  'You want someone to guide you live. For that, see the block printing workshop.',
+  'You expect blocks, colours and fabric to come with it. The guide is a PDF only, so you buy the materials yourself.',
+];
+
 const faqs = [
   {
     q: 'What do I get?',
@@ -39,6 +52,18 @@ const faqs = [
   {
     q: 'Which colours and blocks do I need?',
     a: 'A block, colour made for fabric, cotton or linen fabric and a few simple tools. The guide has a shopping checklist with examples for India and for other countries. Brand names there are examples, not recommendations.',
+  },
+  {
+    q: 'Are the blocks, colours and fabric included?',
+    a: 'No. The guide is a PDF only. You buy the block, fabric colour and fabric yourself, and the shopping checklist inside tells you what to look for.',
+  },
+  {
+    q: 'Can I look inside before buying?',
+    a: 'Yes. This page shows four sample pages: what you need, repeat patterns, drying and washing, and making your own stamp.',
+  },
+  {
+    q: 'Is this the same as your block printing workshop?',
+    a: 'It is the home version of the Kraftykinni block printing workshop. It is a PDF without live guidance, while the workshop is led in person by Shramita Govil for groups in Delhi, Gurgaon and Noida.',
   },
   {
     q: 'Are the pictures real?',
@@ -177,6 +202,25 @@ export default function BlockPrintingGuidePage() {
           </div>
         </section>
 
+        {/* At a glance */}
+        <section className="pb-16">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <dl className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+              {[
+                { k: 'Format', v: `PDF, A4, ${G.pages} pages` },
+                { k: 'Inside', v: `${G.lessons} lessons, ${G.projects} projects` },
+                { k: 'Price', v: G.priceLabel },
+                { k: 'Delivery', v: 'Download after paying on Gumroad' },
+              ].map((row) => (
+                <div key={row.k} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-5">
+                  <dt className="text-xs font-bold uppercase tracking-widest text-brand-pink mb-1">{row.k}</dt>
+                  <dd className="text-sm text-brand-charcoal">{row.v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
         {/* What's inside */}
         <section className="py-16 bg-white">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,6 +240,41 @@ export default function BlockPrintingGuidePage() {
           </div>
         </section>
 
+        {/* Who this is for */}
+        <section className="py-16">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="font-serif text-3xl font-bold text-brand-slate text-center mb-10">
+              Who this guide is <span className="text-brand-pink italic">for</span>
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
+                <h3 className="font-semibold text-brand-charcoal mb-4">A good fit if</h3>
+                <ul className="space-y-3">
+                  {goodFit.map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-gray-600 font-light">
+                      <Check size={18} className="text-brand-pink mt-1 shrink-0" /> {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
+                <h3 className="font-semibold text-brand-charcoal mb-4">Not the right fit if</h3>
+                <ul className="space-y-3 text-gray-600 font-light list-disc pl-5">
+                  {notFit.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+                <Link to="/workshops/block-printing" className="inline-flex items-center gap-2 text-brand-pink font-medium hover:underline underline-offset-4 mt-4">
+                  See the block printing workshop <ArrowRight size={16} />
+                </Link>
+              </div>
+            </div>
+            <div className="text-center mt-10">
+              <BuyButton where="guide_who_for" />
+            </div>
+          </div>
+        </section>
+
         {/* Look inside */}
         <section className="py-16">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -204,16 +283,20 @@ export default function BlockPrintingGuidePage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {G.images.previews.map((p) => (
-                <img
-                  key={p.src}
-                  src={p.src}
-                  alt={p.alt}
-                  width={909}
-                  height={1286}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-auto rounded-xl shadow-md border border-gray-100"
-                />
+                <figure key={p.src}>
+                  <img
+                    src={p.src}
+                    alt={p.alt}
+                    width={909}
+                    height={1286}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-auto rounded-xl shadow-md border border-gray-100"
+                  />
+                  <figcaption className="text-xs text-gray-500 mt-2 text-center">
+                    {p.alt.replace('Guide page: ', '')}
+                  </figcaption>
+                </figure>
               ))}
             </div>
             <div className="text-center mt-10">
@@ -253,6 +336,9 @@ export default function BlockPrintingGuidePage() {
                   <p className="text-gray-600 font-light leading-relaxed">{f.a}</p>
                 </div>
               ))}
+            </div>
+            <div className="text-center mt-10">
+              <BuyButton where="guide_faq" />
             </div>
             <p className="text-sm text-gray-400 mt-10">
               See our <Link to="/terms-of-service" className="text-brand-pink hover:underline">Terms</Link> and{' '}

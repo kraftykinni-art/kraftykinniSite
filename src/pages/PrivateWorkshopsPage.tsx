@@ -284,7 +284,7 @@ export default function PrivateWorkshopsPage() {
                   { icon: <Users size={22} />,       num: '1,500+', label: 'Happy participants' },
                   { icon: <Heart size={22} />,        num: '50+',    label: 'Events conducted' },
                   { icon: <IndianRupee size={22} />,  num: '₹600',   label: 'Starting per person' },
-                  { icon: <Gift size={22} />,         num: '13',     label: 'Activities to choose from' },
+                  { icon: <Gift size={22} />,         num: String(workshopsData.length),     label: 'Activities to choose from' },
                 ].map((s, i) => (
                   <div
                     key={i}

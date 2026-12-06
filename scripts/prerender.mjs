@@ -523,7 +523,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
         <li>Large (100+ participants): ₹600 per person — all materials included</li>
       </ul>
       <h2>${TOTAL_WORKSHOPS} Signature Workshop Activities</h2>
-      <p>Lippan Art, Mandala Art, Tie and Dye, Boho Canvas Art, Bottle Lamp Art, Block Printing, Clay Art, Glass Painting, Texture Art, Tote Bag Painting, Trinket Tray Painting, MDF Fridge Magnet, Canvas Pouch Painting.</p>
+      <p>${Object.entries(WORKSHOPS_DATA).map(([id, w]) => `<a href="/workshops/${id}">${String(w.title).replace(/&/g, '&amp;')}</a>`).join(', ')}.</p>
       <h2>Choose an Activity by What Your Event Needs</h2>
       <ul>
         <li><strong>Most requested by corporate groups:</strong> <a href="/workshops/lippan-art">Lippan Art</a>, <a href="/workshops/mandala-art">Mandala Art</a> and <a href="/workshops/boho-canvas">Boho Canvas</a>.</li>
@@ -535,6 +535,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       </ul>
       <h2>Logistics</h2>
       <p>Group size: 20 to 200+ participants. Location: Delhi, Gurgaon, Noida, and online pan-India. All art supplies provided by Kraftykinni. Your venue needs only tables and chairs. Duration: 1.5 to 2.5 hours depending on activity. Minimum 7 days booking notice required with 50% deposit to confirm. Payment via UPI, bank transfer, or cash.</p>
+      <p><a href="${'https://wa.me/919599622210?text=' + encodeURIComponent("Hi Kraftykinni, I'd like to receive your corporate workshop proposal.\n\nCompany name:\nNumber of participants:\nCity (Delhi / Gurgaon / Noida):\nPreferred date:\nActivity of interest (optional):")}">Request our corporate proposal on WhatsApp</a>: message your team size, city and preferred date and we will send you the corporate workshop proposal.</p>
       <h2>Recent Corporate Sessions</h2>
       <p>Real sessions we have run, with the group size, duration and venue.</p>
       ${caseStudiesHtml('corporate')}
@@ -755,6 +756,13 @@ City: Delhi / Gurgaon / Noida</code></pre>
     bodyContent: `
       <h1>Block Printing at Home: A Beginner PDF Guide</h1>
       <p>Block Printing at Home is a 29-page beginner guide from Kraftykinni, an art workshop studio in Delhi NCR. It takes you from a plain piece of fabric to a printed tote bag and a printed cushion cover, one clear step at a time, with no experience needed. The guide is a PDF that you download after paying on Gumroad.</p>
+      <h2>At a glance</h2>
+      <ul>
+        <li>Format: PDF, A4, 29 pages</li>
+        <li>7 lessons and 2 projects (a tote bag and a cushion cover)</li>
+        <li>Price: $5.99, paid and delivered through Gumroad</li>
+        <li>Text and photos, no videos</li>
+      </ul>
       <h2>What is inside the guide</h2>
       <ul>
         <li>What you need, with a shopping checklist for India and for other countries</li>
@@ -766,6 +774,19 @@ City: Delhi / Gurgaon / Noida</code></pre>
         <li>Drying, heat-setting and washing, with a space to write your colour's label instructions</li>
         <li>A troubleshooting page, a glossary and a bonus page on carving your own stamp safely</li>
       </ul>
+      <h2>Who this guide is for</h2>
+      <ul>
+        <li>You have never block printed and want to start from a plain piece of fabric.</li>
+        <li>You want to try the craft at home before deciding on a workshop.</li>
+        <li>You want to make a tote bag and a cushion cover.</li>
+        <li>You are outside India: the shopping checklist has examples for India and for other countries.</li>
+      </ul>
+      <h2>Who it is not for</h2>
+      <ul>
+        <li>You want video lessons. The guide is a text-and-photo PDF with no videos.</li>
+        <li>You want someone to guide you live. For that, see the <a href="/workshops/block-printing">block printing workshop</a>.</li>
+        <li>You expect blocks, colours and fabric to come with it. The guide is a PDF only, so you buy the materials yourself.</li>
+      </ul>
       <h2>Who wrote it</h2>
       <p>Kraftykinni runs art workshops for companies, schools and private groups in Delhi, Gurgaon and Noida. The studio is led by Shramita Govil, a Fevicryl Certified Artist. This guide is the home version of the <a href="/workshops/block-printing">Kraftykinni block printing workshop</a>.</p>
       <h2>Questions</h2>
@@ -773,6 +794,12 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p>No. It is a text-and-photo PDF guide with no videos. If you would rather learn in person, Kraftykinni runs block printing workshops in Delhi, Gurgaon and Noida.</p>
       <h3>Do I need any experience?</h3>
       <p>No. The guide starts from a plain piece of fabric and goes one step at a time.</p>
+      <h3>Are the blocks, colours and fabric included?</h3>
+      <p>No. The guide is a PDF only. You buy the block, fabric colour and fabric yourself, and the shopping checklist inside tells you what to look for.</p>
+      <h3>Can I look inside before buying?</h3>
+      <p>Yes. The guide page shows four sample pages: what you need, repeat patterns, drying and washing, and making your own stamp.</p>
+      <h3>Is this the same as your block printing workshop?</h3>
+      <p>It is the home version of the Kraftykinni block printing workshop. It is a PDF without live guidance, while the workshop is led in person by Shramita Govil for groups in Delhi, Gurgaon and Noida.</p>
       <h3>Are the pictures real?</h3>
       <p>Some illustrations in the guide are AI-generated. The studio tote, the group workshop photo and the author portrait are real photographs from Kraftykinni.</p>
       <h3>Who sells and delivers it?</h3>
@@ -936,7 +963,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p><strong>Updated October 2026.</strong></p>
       <p>Gurgaon's corporate event scene is full of options — escape rooms, bowling, and go-karting have their place. But after running 50+ team workshops across Cyber City, Udyog Vihar, and DLF Cyber Park, we've seen which activities actually produce conversation, connection, and something teams talk about months later.</p>
       <h2>1. Art Workshop — the #1 pick for genuine connection</h2>
-      <p>Art workshops consistently outperform every other team activity on one metric: conversation. Kraftykinni runs guided art sessions starting at ₹600 per person across Gurgaon, with 13 workshop activities — Lippan Art, Tie and Dye, Boho Canvas, Mandala Art, and more. Every participant takes a finished artwork home. Groups from 20 to 200+ are accommodated. For a real example, read how <a href="/blog/clay-trinket-painting-workshop-cars24-gurgaon">40 Cars24 employees made hand-painted clay trinkets at their Gurgaon office</a> in a single afternoon session.</p>
+      <p>Art workshops consistently outperform every other team activity on one metric: conversation. Kraftykinni runs guided art sessions starting at ₹600 per person across Gurgaon, with more than 20 workshop activities — Lippan Art, Tie and Dye, Boho Canvas, Mandala Art, and more. Every participant takes a finished artwork home. Groups from 20 to 200+ are accommodated. For a real example, read how <a href="/blog/clay-trinket-painting-workshop-cars24-gurgaon">40 Cars24 employees made hand-painted clay trinkets at their Gurgaon office</a> in a single afternoon session.</p>
       <h2>2–10. Other options</h2>
       <p>The full list includes Escape Rooms, Cooking Competitions, Pottery workshops, Photography Walks, Indoor Sports Days, Improv Workshops, Scavenger Hunts, Board Game sessions, and Mixology events — each assessed on group size flexibility and real team outcomes.</p>
       <h2>Book a workshop for your Gurgaon team</h2>
@@ -1055,7 +1082,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <h2>Why Bottle Lamp Art Works at Scale for Schools</h2>
       <p>Bottle Lamp Art is self-paced — faster workers add more intricate detail, slower workers produce cleaner shapes. Both look intentional. The bottle shape guides design decisions for students who say they cannot draw. The upcycling angle adds purpose that works especially well for sustainability-themed events, Earth Day programmes, and environment club activities. For school art workshops across Delhi NCR, it ranks alongside Mandala Art and Tote Bag Painting as one of the most reliable large-group formats.</p>
       <h2>Book a Bottle Lamp Art Workshop for Your School</h2>
-      <p>Bottle Lamp Art is one of Kraftykinni's 13 signature school workshop activities, conducted by Shramita Govil, Fevicryl Certified Artist. Groups from 30 to 300+ students. Pricing from ₹600 per student, all materials included. Available across Delhi, Gurgaon, and Noida. WhatsApp +91 9599622210 or book via kraftykinni.in/school-workshops.</p>
+      <p>Bottle Lamp Art is one of Kraftykinni's signature school workshop activities, conducted by Shramita Govil, Fevicryl Certified Artist. Groups from 30 to 300+ students. Pricing from ₹600 per student, all materials included. Available across Delhi, Gurgaon, and Noida. WhatsApp +91 9599622210 or book via kraftykinni.in/school-workshops.</p>
     `,
   },
 

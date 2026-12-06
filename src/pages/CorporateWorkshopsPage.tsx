@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { Sparkles, CheckCircle2, ArrowRight, Clock, Users, IndianRupee, Award } from 'lucide-react';
+import { Sparkles, CheckCircle2, ArrowRight, Clock, Users, IndianRupee, Award, MessageCircle } from 'lucide-react';
 import { workshopsData } from '../data/workshops';
 import { KRAFTYKINNI_SAME_AS } from '../data/siteConstants';
 import { caseStudiesFor } from '../data/caseStudies';
@@ -12,6 +12,12 @@ import GoogleReviews from '../components/GoogleReviews';
 import KeyTakeaways from '../components/KeyTakeaways';
 import ContactFooter from '../components/ContactFooter';
 import { useBookNow } from '../hooks/useBookNow';
+import { trackContactClick } from '../utils/analytics';
+
+// Opens WhatsApp with a prefilled request. The blank lines are for the visitor to fill in.
+const PROPOSAL_MESSAGE =
+  "Hi Kraftykinni, I'd like to receive your corporate workshop proposal.\n\nCompany name:\nNumber of participants:\nCity (Delhi / Gurgaon / Noida):\nPreferred date:\nActivity of interest (optional):";
+const PROPOSAL_URL = `https://wa.me/919599622210?text=${encodeURIComponent(PROPOSAL_MESSAGE)}`;
 
 const whyUs = [
   { title: 'No experience needed', desc: 'Step-by-step guidance from a Fevicryl-certified facilitator means every participant — from first-timer to secret artist — walks away proud of what they made.' },
@@ -156,6 +162,13 @@ export default function CorporateWorkshopsPage() {
                     Browse Activities
                   </a>
                 </div>
+                <p className="mt-5">
+                  <a href={PROPOSAL_URL} target="_blank" rel="noopener noreferrer"
+                    onClick={() => trackContactClick('whatsapp_click', 'corporate_proposal_hero')}
+                    className="inline-flex items-center gap-2 text-brand-pink font-medium hover:underline underline-offset-4">
+                    <MessageCircle size={18} /> Request our corporate proposal on WhatsApp
+                  </a>
+                </p>
               </motion.div>
 
               <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7, delay: 0.15 }} className="grid grid-cols-2 gap-4">
@@ -304,6 +317,23 @@ export default function CorporateWorkshopsPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* Proposal request band. Mirrors the proposal line in scripts/prerender.mjs. */}
+        <section className="py-16 bg-brand-offwhite">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 className="font-serif text-3xl font-bold text-brand-slate mb-4">
+              Planning a team event? <span className="text-brand-pink italic">Ask for our proposal</span>
+            </h2>
+            <p className="text-gray-600 font-light leading-relaxed mb-8">
+              Message us your team size, city and preferred date, and we will send you the corporate workshop proposal.
+            </p>
+            <a href={PROPOSAL_URL} target="_blank" rel="noopener noreferrer"
+              onClick={() => trackContactClick('whatsapp_click', 'corporate_proposal_band')}
+              className="inline-flex items-center justify-center gap-2 bg-brand-pink hover:bg-brand-pink-light text-white px-8 py-4 rounded-full text-base font-medium transition-all hover:shadow-lg hover:-translate-y-1">
+              <MessageCircle size={18} /> Request our corporate proposal
+            </a>
           </div>
         </section>
 
