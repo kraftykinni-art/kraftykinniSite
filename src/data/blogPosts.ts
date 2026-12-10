@@ -1,3 +1,5 @@
+import { mediaVideo, type MediaVideo } from './media';
+
 export interface BlogFaqItem {
   q: string;
   a: string;
@@ -26,6 +28,7 @@ export interface BlogSection {
   image?: string;              // optional image URL rendered below body
   imageAlt?: string;           // alt text for the image
   imageCaption?: string;       // optional visible caption under the image
+  video?: MediaVideo;          // optional self-hosted silent video (see src/data/media.ts), rendered after the image
 }
 
 // ─── Posts ──────────────────────────────────────────────────────────────────
@@ -2391,6 +2394,7 @@ const allBlogPosts: BlogPost[] = [
     metaDescription:
       'Compare three boho wall décor workshops in Delhi NCR: Wall Rope Art, Canvas Pearl Art and Boho Canvas. Duration, materials, group size, ₹600–₹800/person.',
     publishDate: '2026-10-04',
+    updatedDate: '2026-12-10',
     category: 'Workshop Guides' as const,
     relatedWorkshop: 'canvas-pearl-art',
     excerpt:
@@ -2410,7 +2414,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         heading: "Wall Rope Art: Coiled Rope, Painted by Hand",
-        body: `[Wall Rope Art](/workshops/wall-rope-art) is part sculpture, part canvas. Participants coil natural cotton rope into a circular form on a base board, then paint it with earthy botanical motifs, sunrise scenes and boho-inspired designs.\n\n**Duration:** 2 to 2.5 hours, including the coiling demonstration, guided painting, a drying period and fitting the hanging cord.\n\n**Materials provided:** natural cotton rope, a base board, strong adhesive, acrylic paints in an earthy palette, fine and flat brushes and a jute hanging cord.\n\n**You take home:** a circular rope wall hanging painted with your own design, ready to hang on a nail or hook.\n\n**Group size:** 20 to 200+ participants.`,
+        body: `[Wall Rope Art](/workshops/wall-rope-art) is part sculpture, part canvas. Participants coil natural cotton rope into a circular form on a base board, then paint it with earthy botanical motifs, sunrise scenes and boho-inspired designs.\n\n**Duration:** 2 to 2.5 hours, including the coiling demonstration, guided painting, a drying period and fitting the hanging cord.\n\n**Materials provided:** natural cotton rope, a base board, strong adhesive, acrylic paints in an earthy palette, fine and flat brushes and a jute hanging cord.\n\n**You take home:** a circular rope wall hanging painted with your own design, ready to hang on a nail or hook.\n\n**Group size:** 20 to 200+ participants.\n\nFor eight design ideas with step-by-step videos, see our [rope art ideas guide](/blog/rope-art-ideas-boho-wall-hangings).`,
         image: "https://cdn.kraftykinni.in/assets/wall-rope-art-opt.webp",
         imageAlt: "Wall Rope Art workshop piece, a coiled rope wall hanging painted with boho motifs — Delhi NCR — Kraftykinni",
       },
@@ -3800,6 +3804,128 @@ const allBlogPosts: BlogPost[] = [
       {
         q: "Can the designs be personalised with names or a company logo?",
         a: "Yes. Names can be added to pieces such as fridge magnets, and company logos or event branding can be pre-printed on caps and tote bags before the session.",
+      },
+    ],
+  },
+  {
+    slug: 'rope-art-ideas-boho-wall-hangings',
+    title: "Rope Art Ideas: 8 Boho Wall Hanging Designs and How They Are Made",
+    metaTitle: 'Rope Art Ideas: 8 Boho Wall Hanging Designs | Kraftykinni',
+    metaDescription:
+      'Eight rope art ideas for boho wall hangings, from sun faces to rainbow arches, with step-by-step videos. Try it in a Delhi NCR workshop from ₹600/person.',
+    publishDate: '2026-12-10',
+    category: 'Workshop Guides' as const,
+    relatedWorkshop: 'wall-rope-art',
+    excerpt:
+      "Eight rope art designs, from sun-and-moon faces to rainbow arches and a toucan, shown in step-by-step videos. Learn how a coiled cotton rope wall hanging is made and which colours suit a boho look.",
+    keywords: [
+      "rope art ideas",
+      "rope art painting",
+      "boho rope wall art",
+      "rope wall hanging",
+      "how to make rope art",
+      "what is rope art",
+      "rope art workshop Delhi NCR",
+    ],
+    sections: [
+      {
+        body: `A round board, a roll of cotton rope and some glue are where every piece in this guide starts. The rope is coiled outwards from the centre until the board is covered, and then the painting begins.\n\nThat is rope art: a wall hanging built from coiled cotton rope and painted by hand. Below are eight designs from Kraftykinni's rope art videos, grouped by style, along with the steps that turn a bare board into a finished piece. If you would rather make one with guidance, the [Wall Rope Art workshop](/workshops/wall-rope-art) in Delhi NCR teaches the same method.`,
+      },
+      {
+        heading: "What Is Rope Art?",
+        body: `Rope art is a craft where natural cotton rope is coiled and glued onto a flat board, then painted with colour blocks, motifs and fine outlines. The coils give the surface a ridged texture, and the rope takes paint well, which gives a layered, handmade finish. The finished piece hangs on a nail or hook like a framed artwork.\n\nMacramé, the knotting craft often used for wall hangings, is the better-known relative. Rope art uses no knots: the rope lies flat in a spiral, or in shapes such as arches, and the design is added with paint.\n\nBoho designs lean on suns, leaves, arches and earthy colours, and rope suits all of them. These are the eight designs covered below.`,
+        listItems: [
+          "Sun-and-moon face",
+          "Sunrise over hills with a leaf",
+          "Multicolour waves",
+          "Green circle with a leafy sprig",
+          "Rainbow arches in blue, teal and brown",
+          "Blue eye-style circle",
+          "Toucan on a branch",
+          "Black leaf on a solid orange circle",
+        ],
+        listType: 'ol',
+      },
+      {
+        heading: "How a Rope Art Wall Hanging Is Made",
+        body: `Every video in this guide follows the same sequence, whether the board is round or rectangular.`,
+        listItems: [
+          "**Start with a base board.** The videos use round boards, and one set of pieces is made on rectangular boards.",
+          "**Glue and coil the rope.** Cotton rope is glued onto the board in a tight spiral from the centre, or laid down in arch shapes on a rectangular board. In the workshop this step takes about 20 to 25 minutes.",
+          "**Let the base set.** The glued rope needs a short time to dry and bond to the board before it is painted.",
+          "**Paint colour blocks, then details.** Broad colour goes on first. Fine brushes or a marker then add outlines and small details.",
+          "**Add a hanging cord.** In the workshop a jute hanging cord is fitted, so the piece can go straight onto a nail or hook.",
+        ],
+        listType: 'ol',
+      },
+      {
+        heading: "Sun-and-Moon Faces",
+        body: `A face split into a sun half and a moon half is one of the most recognisable rope art designs, and the video below shows how it is built. The face is outlined in black on the plain cream rope first, then filled in with orange, red, yellow and blue, with a sunburst of colour around one side.`,
+        video: mediaVideo('rope-art-sun-face-wall-hanging'),
+      },
+      {
+        heading: "Leaves, Sunrises and Colour Waves",
+        body: `Round pieces suit simple landscape scenes. The leaf-and-sunrise video below shows several: a sun rising over layered hills with a black leaf sprig, a pattern of flowing multicolour waves, and a green circle with a leafy sprig at the centre.\n\nThese match the motifs the Wall Rope Art workshop introduces: sunrise arcs, leaf sprays and circular colour blocks. In a session, Shramita Govil introduces the painting motifs and helps each participant choose a design.`,
+        video: mediaVideo('rope-art-leaf-and-sunrise-wall-hangings'),
+        image: "https://cdn.kraftykinni.in/rope-art-blue-and-red-botanical-wall-hangings-kraftykinni.webp",
+        imageAlt: "Two painted rope art wall hangings, one in blue and white with a leaf sprig and moon, the other in red and orange with a black flower, sun and leaf",
+        imageCaption: "Two rope art designs built from leaf, flower and sun motifs",
+      },
+      {
+        heading: "Rainbow Arches and Eye-Style Circles",
+        body: `Arches are the most direct boho shape. On rectangular boards the rope is glued down in nested arch outlines, and each band is then painted in its own shade: navy, turquoise, white and a tan brown in the video below. The same video shows a blue circle with a pale centre, painted on a panel of flowing rope lines. The photo below shows a smaller round piece with a teal arch, a sun and a black leaf sprig.`,
+        video: mediaVideo('rope-art-rainbow-arch-panels'),
+        image: "https://cdn.kraftykinni.in/rope-art-teal-arch-piece-kraftykinni.webp",
+        imageAlt: "A woman holding up a small round rope art piece painted with a teal arch, a sun and a black leaf sprig",
+        imageCaption: "A teal arch, a sun and a leaf sprig on a small round piece",
+      },
+      {
+        heading: "Birds and Bold Single Motifs",
+        body: `Rope can carry more than patterns. The last video shows a toucan perched on a branch, surrounded by leaves and red dots, and a black leaf sprig on a bright orange circle with a yellow centre. The leaf piece shows how little a design needs: one background colour and one motif. A teal monstera leaf on white rope, shown in the photo below, is another single-motif design.`,
+        video: mediaVideo('rope-art-toucan-and-leaf-wall-hangings'),
+        image: "https://cdn.kraftykinni.in/rope-art-monstera-leaf-piece-kraftykinni.webp",
+        imageAlt: "A man holding up a small round rope art piece painted with a teal monstera leaf on a white background",
+        imageCaption: "A teal monstera leaf on white rope",
+      },
+      {
+        heading: "Choosing Colours for a Boho Look",
+        body: `The Wall Rope Art workshop uses a curated earthy palette of cream, terracotta, teal, ochre and deep green. The videos show that the same rope also takes bright orange, red and green, so a piece can be as muted or as bold as you like.`,
+        image: "https://cdn.kraftykinni.in/rope-art-finished-pieces-on-table-kraftykinni.webp",
+        imageAlt: "A table of finished painted rope art wall hangings in different colours and patterns, with paints and brushes beside them",
+        imageCaption: "Finished rope art pieces laid out together, each painted differently",
+      },
+      {
+        heading: "Try Rope Art in a Group Workshop",
+        body: `Kraftykinni's [Wall Rope Art workshop](/workshops/wall-rope-art) runs for 2 to 2.5 hours and covers the coiling demonstration, guided painting, drying time and fitting the hanging cord. It is led by [Shramita Govil](/about), a Fevicryl Certified Artist, and no art experience is needed. Groups of 20 to 200+ are accommodated across Delhi, Gurgaon and Noida at ₹600–₹800 per person, with all materials included.\n\nTeams can see the wider list of formats on the [corporate art workshops](/corporate-art-workshops) page, and the [boho wall art comparison](/blog/boho-wall-art-workshop-delhi-ncr) shows how rope art differs from Canvas Pearl Art and Boho Canvas. To check availability, WhatsApp **+91 9599622210** with your group size, location and preferred date.`,
+        image: "https://cdn.kraftykinni.in/rope-art-group-holding-finished-pieces-kraftykinni.webp",
+        imageAlt: "A group of people in an office holding up painted rope art pieces, with a table of paints and materials in front of them",
+        imageCaption: "A group holding up painted rope art pieces",
+      },
+    ],
+    faq: [
+      {
+        q: "What is rope art?",
+        a: "Rope art is a wall hanging made by gluing natural cotton rope onto a board in coils and painting it with colour blocks, motifs and fine outlines.",
+      },
+      {
+        q: "Is rope art the same as macramé?",
+        a: "No. Macramé is a knotting craft. Rope art uses no knots: the rope is coiled flat and glued onto a board, and the design is painted on top.",
+      },
+      {
+        q: "What materials are used for rope art?",
+        a: "Natural cotton rope, a base board, strong adhesive, acrylic paints, brushes and a jute hanging cord. In Kraftykinni workshops all of these are supplied.",
+      },
+      {
+        q: "How long does a rope art workshop take?",
+        a: "The Wall Rope Art workshop runs for 2 to 2.5 hours, including a coiling demonstration, guided painting, drying time and fitting the hanging cord.",
+      },
+      {
+        q: "Do I need art experience to make rope art?",
+        a: "No. In the Kraftykinni workshop, Shramita Govil guides the coiling and painting step by step, and the rope gives a forgiving surface to paint on.",
+      },
+      {
+        q: "Where can I do a rope art workshop in Delhi NCR?",
+        a: "Kraftykinni runs Wall Rope Art workshops across Delhi, Gurgaon and Noida, at ₹600–₹800 per person with all materials included.",
       },
     ],
   },

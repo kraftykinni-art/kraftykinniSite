@@ -1,3 +1,4 @@
+import { mediaPhotos, mediaVideos, type MediaPhoto, type MediaVideo } from './media';
 const CDN = 'https://cdn.kraftykinni.in/assets';
 const bohoArt = `${CDN}/boho-art-opt.webp`;
 const bottleArt = `${CDN}/bottle-art-opt.webp`;
@@ -57,6 +58,9 @@ export interface Workshop {
   whatYouMake: string;
   whoBenefits: string;
   keywords: string[];
+  gallery?: MediaPhoto[];
+  videos?: MediaVideo[];
+  relatedGuide?: { href: string; label: string };
   faq?: WorkshopFaqItem[];
   howToSteps?: WorkshopHowToStep[];
   citation?: WorkshopCitation;
@@ -153,6 +157,24 @@ export const workshopsData: Workshop[] = [
     whatYouMake: 'A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.',
     whoBenefits: 'Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired.',
     keywords: ['wall rope art workshop Delhi', 'rope art class Delhi NCR', 'rope wall hanging workshop', 'boho rope art workshop', 'rope craft workshop Delhi NCR'],
+    gallery: mediaPhotos([
+      'rope-art-group-holding-finished-pieces',
+      'rope-art-finished-pieces-on-table',
+      'rope-art-sun-face-on-easel',
+      'rope-art-blue-and-red-botanical-wall-hangings',
+      'rope-art-orange-flower-piece',
+      'rope-art-pink-sky-piece',
+      'rope-art-monstera-leaf-piece',
+      'rope-art-teal-arch-piece',
+    ]),
+    videos: mediaVideos([
+      'rope-art-leaf-and-sunrise-wall-hangings',
+      'rope-art-sun-face-wall-hanging',
+    ]),
+    relatedGuide: {
+      href: '/blog/rope-art-ideas-boho-wall-hangings',
+      label: 'Rope art ideas: 8 boho wall hanging designs',
+    },
     faq: [
       {
         q: 'What is Wall Rope Art?',

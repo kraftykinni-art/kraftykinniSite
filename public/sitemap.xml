@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://kraftykinni.in/workshops/wall-rope-art</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -206,7 +206,7 @@
   </url>
   <url>
     <loc>https://kraftykinni.in/blog</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -368,7 +368,13 @@
   </url>
   <url>
     <loc>https://kraftykinni.in/blog/boho-wall-art-workshop-delhi-ncr</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kraftykinni.in/blog/rope-art-ideas-boho-wall-hangings</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

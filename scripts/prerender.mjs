@@ -187,6 +187,56 @@ const CASE_STUDIES = loadPrerenderLiteral('caseStudies.ts');
 
 const escHtml = (text) => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// ─── Rope art photos and videos (src/data/media.ts) ──────────────────────────
+// Same single-source pattern as the literals above. The React pages and this
+// plain-HTML copy both read the same entries, so captions, alt text and the
+// VideoObject structured data cannot drift apart.
+const MEDIA = loadPrerenderLiteral('media.ts');
+function mediaItem(kind, id) {
+  const item = MEDIA[kind].find((x) => x.id === id);
+  if (!item) {
+    console.error(`❌  media.ts: no ${kind} entry with id "${id}".`);
+    process.exit(1);
+  }
+  return item;
+}
+function isoDuration(totalSeconds) {
+  const m = Math.floor(totalSeconds / 60);
+  const sec = totalSeconds % 60;
+  return `PT${m ? `${m}M` : ''}${sec || !m ? `${sec}S` : ''}`;
+}
+// Must match videoObjectSchema() in src/data/media.ts.
+function videoSchemaFor(id, pageUrl) {
+  const v = mediaItem('videos', id);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.name,
+    description: v.description,
+    thumbnailUrl: [v.poster],
+    uploadDate: v.uploadDate,
+    duration: isoDuration(v.durationSeconds),
+    contentUrl: v.src,
+    width: v.width,
+    height: v.height,
+    publisher: {
+      '@type': 'Organization',
+      name: 'Kraftykinni',
+      url: 'https://kraftykinni.in',
+      logo: { '@type': 'ImageObject', url: 'https://cdn.kraftykinni.in/logo.jpeg' },
+    },
+    mainEntityOfPage: pageUrl,
+  };
+}
+function videoHtml(id) {
+  const v = mediaItem('videos', id);
+  return `<figure><video controls playsinline preload="none" poster="${v.poster}" width="${v.width}" height="${v.height}"><source src="${v.src}" type="video/mp4">${escHtml(v.description)}</video><figcaption>${escHtml(v.caption)}</figcaption></figure>`;
+}
+function photoHtml(id) {
+  const p = mediaItem('photos', id);
+  return `<figure><img src="${p.src}" alt="${escHtml(p.alt)}" width="${p.width}" height="${p.height}" loading="lazy"><figcaption>${escHtml(p.caption)}</figcaption></figure>`;
+}
+
 // Audience sections (students, kids, adults, corporate) for one city route.
 function cityAudiencesHtml(cityKey) {
   const c = CITY_LANDING[cityKey];
@@ -296,6 +346,7 @@ if (UNPUBLISHED_SLUGS.size) {
 const PAGE_LASTMOD_DEFAULT = '2026-10-26';
 const PAGE_LASTMOD = {
   // '/about': '2026-10-26',
+  '/workshops/wall-rope-art': '2026-12-10', // gallery, videos and link to the rope art ideas guide added
 };
 function lastModFor(routePath) {
   const m = routePath.match(/^\/blog\/(.+)$/);
@@ -1652,8 +1703,9 @@ City: Delhi / Gurgaon / Noida</code></pre>
     title: 'Rope Art Workshop Delhi NCR: Wall Hanging | Kraftykinni',
     description: 'Make rope art in a guided group workshop: coil cotton rope into a wall hanging and paint it with boho motifs. 2–2.5 hours, from ₹600/person, Delhi NCR.',
     ogImage: 'https://cdn.kraftykinni.in/assets/wall-rope-art-opt.webp',
+    schemas: ['rope-art-leaf-and-sunrise-wall-hangings', 'rope-art-sun-face-wall-hanging'].map((id) => videoSchemaFor(id, 'https://kraftykinni.in/workshops/wall-rope-art')),
     h1: 'Wall Rope Art Workshop in Delhi NCR',
-    bodyContent: `<h1>Wall Rope Art Workshop in Delhi NCR</h1><p>Wall Rope Art is one of our most visually striking workshops — participants coil natural cotton rope into circular forms and paint them with earthy botanical motifs, sunrise scenes, and boho-inspired designs that become show-stopping wall décor. The combination of tactile rope-work and freehand painting makes it uniquely satisfying: part sculpture, part canvas. Every piece is different, and every participant walks away genuinely surprised by what they have created.</p><p>The rope-coiling technique is related to <a href="https://en.wikipedia.org/wiki/Macram%C3%A9" rel="noopener">macramé</a>, a centuries-old knotting craft traditionally used for wall hangings, plant holders, and home décor.</p><h2>What you make</h2><p>A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.</p><h2>Who it is for</h2><p>Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired. Duration: 2 to 2.5 hours. Groups from 20 to 200+. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The two-stage process — coiling then painting — keeps participants engaged for the full session. The coiling phase is meditative and collaborative; the painting phase is expressive and personal. No two finished pieces look the same, which sparks genuine conversation and creative pride across the group.</p><h2>Frequently Asked Questions</h2><h3>What is Wall Rope Art?</h3><p>Wall Rope Art is a craft technique where natural cotton rope is coiled and glued into a circular form, then painted with earthy colours, botanical motifs, and boho-inspired designs. The finished piece is a unique wall hanging that combines the texture of natural rope with hand-painted artwork.</p><h3>Do I need any art experience to participate?</h3><p>No experience is required. Shramita guides participants through the coiling technique and the painting process step by step. The rope provides a natural, forgiving surface to paint on — even participants who consider themselves non-artists consistently produce beautiful results.</p><h3>How long does a Wall Rope Art workshop take?</h3><p>A Wall Rope Art session runs for 2 to 2.5 hours, including a demonstration of the coiling technique, guided painting of botanical and boho motifs, a drying period, and fitting of the jute hanging cord so the piece is ready to display immediately.</p>`,
+    bodyContent: `<h1>Wall Rope Art Workshop in Delhi NCR</h1><p>Wall Rope Art is one of our most visually striking workshops — participants coil natural cotton rope into circular forms and paint them with earthy botanical motifs, sunrise scenes, and boho-inspired designs that become show-stopping wall décor. The combination of tactile rope-work and freehand painting makes it uniquely satisfying: part sculpture, part canvas. Every piece is different, and every participant walks away genuinely surprised by what they have created.</p><p>The rope-coiling technique is related to <a href="https://en.wikipedia.org/wiki/Macram%C3%A9" rel="noopener">macramé</a>, a centuries-old knotting craft traditionally used for wall hangings, plant holders, and home décor.</p><h2>What you make</h2><p>A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.</p><h2>Who it is for</h2><p>Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired. Duration: 2 to 2.5 hours. Groups from 20 to 200+. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The two-stage process — coiling then painting — keeps participants engaged for the full session. The coiling phase is meditative and collaborative; the painting phase is expressive and personal. No two finished pieces look the same, which sparks genuine conversation and creative pride across the group.</p><h2>See it made</h2><p>Watch how Wall Rope Art pieces come together, from bare board to finished wall hanging.</p>${videoHtml('rope-art-leaf-and-sunrise-wall-hangings')}${videoHtml('rope-art-sun-face-wall-hanging')}${['rope-art-group-holding-finished-pieces', 'rope-art-finished-pieces-on-table', 'rope-art-sun-face-on-easel', 'rope-art-blue-and-red-botanical-wall-hangings', 'rope-art-orange-flower-piece', 'rope-art-pink-sky-piece', 'rope-art-monstera-leaf-piece', 'rope-art-teal-arch-piece'].map(photoHtml).join('')}<p><a href="/blog/rope-art-ideas-boho-wall-hangings">Rope art ideas: 8 boho wall hanging designs</a></p><h2>Frequently Asked Questions</h2><h3>What is Wall Rope Art?</h3><p>Wall Rope Art is a craft technique where natural cotton rope is coiled and glued into a circular form, then painted with earthy colours, botanical motifs, and boho-inspired designs. The finished piece is a unique wall hanging that combines the texture of natural rope with hand-painted artwork.</p><h3>Do I need any art experience to participate?</h3><p>No experience is required. Shramita guides participants through the coiling technique and the painting process step by step. The rope provides a natural, forgiving surface to paint on — even participants who consider themselves non-artists consistently produce beautiful results.</p><h3>How long does a Wall Rope Art workshop take?</h3><p>A Wall Rope Art session runs for 2 to 2.5 hours, including a demonstration of the coiling technique, guided painting of botanical and boho motifs, a drying period, and fitting of the jute hanging cord so the piece is ready to display immediately.</p>`,
   },
 
   // ── Botanical Dyeing Printing ────────────────────────────────────────────
@@ -2657,6 +2709,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p><strong>Materials provided:</strong> natural cotton rope, a base board, strong adhesive, acrylic paints in an earthy palette, fine and flat brushes and a jute hanging cord.</p>
       <p><strong>You take home:</strong> a circular rope wall hanging painted with your own design, ready to hang on a nail or hook.</p>
       <p><strong>Group size:</strong> 20 to 200+ participants.</p>
+      <p>For eight design ideas with step-by-step videos, see our <a href="/blog/rope-art-ideas-boho-wall-hangings">rope art ideas guide</a>.</p>
       <h2>Canvas Pearl Art: Pearls on Black Canvas</h2>
       <p><a href="/workshops/canvas-pearl-art">Canvas Pearl Art</a> adapts the traditional string-and-nail technique. Instead of thread wound around pins, participants glue pearls directly onto a black canvas, building radiating, spiral or symmetrical patterns one pearl at a time from a central point.</p>
       <p><strong>Duration:</strong> 2 to 2.5 hours, because a full pearl pattern takes more time than a painted piece.</p>
@@ -2691,6 +2744,75 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p>Pricing is ₹600–₹800 per person with all materials included.</p>
       <h3>Can I book one of these workshops for a private party?</h3>
       <p>Yes. Private groups of 10 to 80+ can book at ₹600–₹800 per person, with all materials included. See the private art workshops page for details.</p>
+    `,
+  },
+  {
+    path: '/blog/rope-art-ideas-boho-wall-hangings',
+    title: "Rope Art Ideas: 8 Boho Wall Hanging Designs | Kraftykinni",
+    description: "Eight rope art ideas for boho wall hangings, from sun faces to rainbow arches, with step-by-step videos. Try it in a Delhi NCR workshop from ₹600/person.",
+    h1: "Rope Art Ideas: 8 Boho Wall Hanging Designs and How They Are Made",
+    schemas: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        'headline': "Rope Art Ideas: 8 Boho Wall Hanging Designs and How They Are Made",
+        'description': "Eight rope art ideas for boho wall hangings, from sun faces to rainbow arches, with step-by-step videos. Try it in a Delhi NCR workshop from ₹600/person.",
+        'url': 'https://kraftykinni.in/blog/rope-art-ideas-boho-wall-hangings',
+        'datePublished': '2026-12-10',
+        'dateModified': '2026-12-10',
+        'author': { '@type': 'Person', 'name': 'Shramita Govil', 'url': 'https://kraftykinni.in/about' },
+        'publisher': { '@type': 'Organization', 'name': 'Kraftykinni', 'url': 'https://kraftykinni.in', 'logo': { '@type': 'ImageObject', 'url': 'https://cdn.kraftykinni.in/logo.jpeg' } },
+        'mainEntityOfPage': { '@type': 'WebPage', '@id': 'https://kraftykinni.in/blog/rope-art-ideas-boho-wall-hangings' },
+      },
+      ...['rope-art-sun-face-wall-hanging', 'rope-art-leaf-and-sunrise-wall-hangings', 'rope-art-rainbow-arch-panels', 'rope-art-toucan-and-leaf-wall-hangings'].map((id) => videoSchemaFor(id, 'https://kraftykinni.in/blog/rope-art-ideas-boho-wall-hangings')),
+    ],
+    bodyContent: `<h1>Rope Art Ideas: 8 Boho Wall Hanging Designs and How They Are Made</h1>
+      <p>A round board, a roll of cotton rope and some glue are where every piece in this guide starts. The rope is coiled outwards from the centre until the board is covered, and then the painting begins.</p>
+      <p>That is rope art: a wall hanging built from coiled cotton rope and painted by hand. Below are eight designs from Kraftykinni's rope art videos, grouped by style, along with the steps that turn a bare board into a finished piece. If you would rather make one with guidance, the <a href="/workshops/wall-rope-art">Wall Rope Art workshop</a> in Delhi NCR teaches the same method.</p>
+      <h2>What Is Rope Art?</h2>
+      <p>Rope art is a craft where natural cotton rope is coiled and glued onto a flat board, then painted with colour blocks, motifs and fine outlines. The coils give the surface a ridged texture, and the rope takes paint well, which gives a layered, handmade finish. The finished piece hangs on a nail or hook like a framed artwork.</p>
+      <p>Macramé, the knotting craft often used for wall hangings, is the better-known relative. Rope art uses no knots: the rope lies flat in a spiral, or in shapes such as arches, and the design is added with paint.</p>
+      <p>Boho designs lean on suns, leaves, arches and earthy colours, and rope suits all of them. These are the eight designs covered below.</p>
+      <ol><li>Sun-and-moon face</li><li>Sunrise over hills with a leaf</li><li>Multicolour waves</li><li>Green circle with a leafy sprig</li><li>Rainbow arches in blue, teal and brown</li><li>Blue eye-style circle</li><li>Toucan on a branch</li><li>Black leaf on a solid orange circle</li></ol>
+      <h2>How a Rope Art Wall Hanging Is Made</h2>
+      <p>Every video in this guide follows the same sequence, whether the board is round or rectangular.</p>
+      <ol><li><strong>Start with a base board.</strong> The videos use round boards, and one set of pieces is made on rectangular boards.</li><li><strong>Glue and coil the rope.</strong> Cotton rope is glued onto the board in a tight spiral from the centre, or laid down in arch shapes on a rectangular board. In the workshop this step takes about 20 to 25 minutes.</li><li><strong>Let the base set.</strong> The glued rope needs a short time to dry and bond to the board before it is painted.</li><li><strong>Paint colour blocks, then details.</strong> Broad colour goes on first. Fine brushes or a marker then add outlines and small details.</li><li><strong>Add a hanging cord.</strong> In the workshop a jute hanging cord is fitted, so the piece can go straight onto a nail or hook.</li></ol>
+      <h2>Sun-and-Moon Faces</h2>
+      <p>A face split into a sun half and a moon half is one of the most recognisable rope art designs, and the video below shows how it is built. The face is outlined in black on the plain cream rope first, then filled in with orange, red, yellow and blue, with a sunburst of colour around one side.</p>
+      ${videoHtml('rope-art-sun-face-wall-hanging')}
+      <h2>Leaves, Sunrises and Colour Waves</h2>
+      <p>Round pieces suit simple landscape scenes. The leaf-and-sunrise video below shows several: a sun rising over layered hills with a black leaf sprig, a pattern of flowing multicolour waves, and a green circle with a leafy sprig at the centre.</p>
+      <p>These match the motifs the Wall Rope Art workshop introduces: sunrise arcs, leaf sprays and circular colour blocks. In a session, Shramita Govil introduces the painting motifs and helps each participant choose a design.</p>
+      ${videoHtml('rope-art-leaf-and-sunrise-wall-hangings')}
+      ${photoHtml('rope-art-blue-and-red-botanical-wall-hangings')}
+      <h2>Rainbow Arches and Eye-Style Circles</h2>
+      <p>Arches are the most direct boho shape. On rectangular boards the rope is glued down in nested arch outlines, and each band is then painted in its own shade: navy, turquoise, white and a tan brown in the video below. The same video shows a blue circle with a pale centre, painted on a panel of flowing rope lines. The photo below shows a smaller round piece with a teal arch, a sun and a black leaf sprig.</p>
+      ${videoHtml('rope-art-rainbow-arch-panels')}
+      ${photoHtml('rope-art-teal-arch-piece')}
+      <h2>Birds and Bold Single Motifs</h2>
+      <p>Rope can carry more than patterns. The last video shows a toucan perched on a branch, surrounded by leaves and red dots, and a black leaf sprig on a bright orange circle with a yellow centre. The leaf piece shows how little a design needs: one background colour and one motif. A teal monstera leaf on white rope, shown in the photo below, is another single-motif design.</p>
+      ${videoHtml('rope-art-toucan-and-leaf-wall-hangings')}
+      ${photoHtml('rope-art-monstera-leaf-piece')}
+      <h2>Choosing Colours for a Boho Look</h2>
+      <p>The Wall Rope Art workshop uses a curated earthy palette of cream, terracotta, teal, ochre and deep green. The videos show that the same rope also takes bright orange, red and green, so a piece can be as muted or as bold as you like.</p>
+      ${photoHtml('rope-art-finished-pieces-on-table')}
+      <h2>Try Rope Art in a Group Workshop</h2>
+      <p>Kraftykinni's <a href="/workshops/wall-rope-art">Wall Rope Art workshop</a> runs for 2 to 2.5 hours and covers the coiling demonstration, guided painting, drying time and fitting the hanging cord. It is led by <a href="/about">Shramita Govil</a>, a Fevicryl Certified Artist, and no art experience is needed. Groups of 20 to 200+ are accommodated across Delhi, Gurgaon and Noida at ₹600–₹800 per person, with all materials included.</p>
+      <p>Teams can see the wider list of formats on the <a href="/corporate-art-workshops">corporate art workshops</a> page, and the <a href="/blog/boho-wall-art-workshop-delhi-ncr">boho wall art comparison</a> shows how rope art differs from Canvas Pearl Art and Boho Canvas. To check availability, WhatsApp <strong>+91 9599622210</strong> with your group size, location and preferred date.</p>
+      ${photoHtml('rope-art-group-holding-finished-pieces')}
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is rope art?</h3>
+      <p>Rope art is a wall hanging made by gluing natural cotton rope onto a board in coils and painting it with colour blocks, motifs and fine outlines.</p>
+      <h3>Is rope art the same as macramé?</h3>
+      <p>No. Macramé is a knotting craft. Rope art uses no knots: the rope is coiled flat and glued onto a board, and the design is painted on top.</p>
+      <h3>What materials are used for rope art?</h3>
+      <p>Natural cotton rope, a base board, strong adhesive, acrylic paints, brushes and a jute hanging cord. In Kraftykinni workshops all of these are supplied.</p>
+      <h3>How long does a rope art workshop take?</h3>
+      <p>The Wall Rope Art workshop runs for 2 to 2.5 hours, including a coiling demonstration, guided painting, drying time and fitting the hanging cord.</p>
+      <h3>Do I need art experience to make rope art?</h3>
+      <p>No. In the Kraftykinni workshop, Shramita Govil guides the coiling and painting step by step, and the rope gives a forgiving surface to paint on.</p>
+      <h3>Where can I do a rope art workshop in Delhi NCR?</h3>
+      <p>Kraftykinni runs Wall Rope Art workshops across Delhi, Gurgaon and Noida, at ₹600–₹800 per person with all materials included.</p>
     `,
   },
   {
@@ -4177,6 +4299,7 @@ const sitemapEntries = [
   { loc: '/blog/mandala-art-workshop-delhi-ncr-beginners-guide', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/texture-art-workshop-delhi-ncr-beginners-guide', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/boho-wall-art-workshop-delhi-ncr', priority: '0.8', changefreq: 'monthly' },
+  { loc: '/blog/rope-art-ideas-boho-wall-hangings', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/team-building-activities-noida-2026', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/painting-workshop-for-adults-delhi-ncr-groups', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/kids-birthday-party-art-workshop-delhi-noida', priority: '0.8', changefreq: 'monthly' },

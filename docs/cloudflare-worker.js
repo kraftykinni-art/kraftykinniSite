@@ -107,7 +107,7 @@ export default {
     }
     // Keep this in sync with the <meta http-equiv="Content-Security-Policy">
     // in index.html — same allowed origins (Google Fonts, GA, AdSense,
-    // the Cloudflare image CDN, and the Web3Forms contact endpoint).
+    // the Cloudflare image and video CDN, and the Web3Forms contact endpoint).
     newResponse.headers.set(
       'Content-Security-Policy',
       "default-src 'self'; " +
@@ -115,6 +115,7 @@ export default {
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
       "font-src 'self' https://fonts.gstatic.com; " +
       "img-src 'self' data: https://cdn.kraftykinni.in https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google; " +
+      "media-src 'self' https://cdn.kraftykinni.in; " +
       "connect-src 'self' https://www.google-analytics.com https://api.web3forms.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://googleads.g.doubleclick.net https://static.cloudflareinsights.com https://*.adtrafficquality.google; " +
       "frame-src https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.adtrafficquality.google https://www.google.com; " +
       "base-uri 'self'; form-action 'self' https://api.web3forms.com;"

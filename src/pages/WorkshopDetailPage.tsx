@@ -6,6 +6,8 @@ import { Clock, CheckCircle2, ArrowLeft, ArrowRight, Users, MapPin, Package, Awa
 import { workshopsData } from '../data/workshops';
 import { KRAFTYKINNI_SAME_AS } from '../data/siteConstants';
 import ContactFooter from '../components/ContactFooter';
+import VideoPlayer from '../components/VideoPlayer';
+import { videoObjectSchema } from '../data/media';
 import { useBookNow } from '../hooks/useBookNow';
 
 export default function WorkshopDetailPage() {
@@ -83,6 +85,8 @@ export default function WorkshopDetailPage() {
     })),
   } : null;
 
+  const videoSchemas = (workshop.videos ?? []).map((v) => videoObjectSchema(v, canonical));
+
   return (
     <>
       <Helmet>
@@ -105,6 +109,9 @@ export default function WorkshopDetailPage() {
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
         {howToSchema && <script type="application/ld+json">{JSON.stringify(howToSchema)}</script>}
+        {videoSchemas.map((vs, i) => (
+          <script key={`video-${i}`} type="application/ld+json">{JSON.stringify(vs)}</script>
+        ))}
       </Helmet>
 
       <main className="pt-24 bg-brand-offwhite">
@@ -201,6 +208,58 @@ export default function WorkshopDetailPage() {
             </div>
           </div>
         </section>
+
+        {/* Photos and silent videos — shown only for workshops that have media in media.ts */}
+        {((workshop.videos?.length ?? 0) > 0 || (workshop.gallery?.length ?? 0) > 0) && (
+          <section className="py-16 bg-white">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <h2 className="font-serif text-3xl font-bold text-brand-slate text-center mb-3">
+                See It <span className="text-brand-pink italic">Made</span>
+              </h2>
+              <p className="text-center text-gray-600 font-light max-w-2xl mx-auto mb-10">
+                Watch how {workshop.title} pieces come together, from bare board to finished wall hanging.
+              </p>
+
+              {workshop.videos && workshop.videos.length > 0 && (
+                <div className="flex flex-wrap justify-center gap-x-10 gap-y-2 mb-10">
+                  {workshop.videos.map((v) => (
+                    <VideoPlayer key={v.id} video={v} />
+                  ))}
+                </div>
+              )}
+
+              {workshop.gallery && workshop.gallery.length > 0 && (
+                <div className="columns-2 md:columns-3 gap-6">
+                  {workshop.gallery.map((p) => (
+                    <figure key={p.id} className="break-inside-avoid mb-6">
+                      <img
+                        src={p.src}
+                        alt={p.alt}
+                        width={p.width}
+                        height={p.height}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-auto rounded-2xl shadow-sm"
+                      />
+                      <figcaption className="mt-2 text-sm text-brand-charcoal/70 italic text-center">{p.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
+
+              {workshop.relatedGuide && (
+                <p className="text-center mt-10">
+                  <Link
+                    to={workshop.relatedGuide.href}
+                    className="inline-flex items-center gap-2 text-brand-pink font-medium hover:underline underline-offset-4"
+                  >
+                    {workshop.relatedGuide.label} <ArrowRight size={16} />
+                  </Link>
+                </p>
+              )}
+            </div>
+          </section>
+        )}
 
         {/* Home guide (Gumroad) — shown only on the block printing workshop */}
         {workshop.id === 'block-printing' && (

@@ -9,6 +9,8 @@ import { workshopsData } from '../data/workshops';
 import ContactFooter from '../components/ContactFooter';
 import { useBookNow } from '../hooks/useBookNow';
 import AdSenseAd from '../components/AdSenseAd';
+import VideoPlayer from '../components/VideoPlayer';
+import { videoObjectSchema } from '../data/media';
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
@@ -204,6 +206,10 @@ export default function BlogPostPage() {
     })),
   } : null;
 
+  const videoSchemas = post.sections
+    .filter((sec) => sec.video)
+    .map((sec) => videoObjectSchema(sec.video!, canonical));
+
   return (
     <>
       <Helmet>
@@ -227,6 +233,9 @@ export default function BlogPostPage() {
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
+        {videoSchemas.map((vs, i) => (
+          <script key={`video-${i}`} type="application/ld+json">{JSON.stringify(vs)}</script>
+        ))}
       </Helmet>
 
       <main className="pt-24 bg-brand-offwhite min-h-screen">
@@ -325,6 +334,12 @@ export default function BlogPostPage() {
 
               {section.image && section.imageCaption && (
                 <p className="text-sm text-brand-charcoal/70 italic text-center -mt-3 mb-6">{section.imageCaption}</p>
+              )}
+
+              {section.video && (
+                <div className="flex justify-center">
+                  <VideoPlayer video={section.video} />
+                </div>
               )}
 
               {section.listItems && section.listItems.length > 0 && (
