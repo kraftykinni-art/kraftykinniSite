@@ -166,6 +166,7 @@ export const workshopsData: Workshop[] = [
       'rope-art-pink-sky-piece',
       'rope-art-monstera-leaf-piece',
       'rope-art-teal-arch-piece',
+      'rope-art-party-group-with-finished-pieces',
     ]),
     videos: mediaVideos([
       'rope-art-leaf-and-sunrise-wall-hangings',
@@ -339,6 +340,7 @@ export const workshopsData: Workshop[] = [
     whatYouMake: 'A finished boho-style canvas painting in earthy, warm tones — ready to hang at home or gift.',
     whoBenefits: 'Popular choice for corporate team events, art days at schools and colleges, and private birthday or kitty parties.',
     keywords: ['canvas painting workshop Delhi', 'boho art workshop Delhi NCR', 'abstract painting class Delhi', 'canvas painting corporate activity', 'boho canvas workshop team building'],
+    gallery: mediaPhotos(['boho-canvas-nine-tile-grid', 'boho-canvas-on-easel']),
     faq: [
       {
         q: 'What is Boho Canvas Art?',

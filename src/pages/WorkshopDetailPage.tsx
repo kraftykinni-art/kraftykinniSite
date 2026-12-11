@@ -214,10 +214,16 @@ export default function WorkshopDetailPage() {
           <section className="py-16 bg-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <h2 className="font-serif text-3xl font-bold text-brand-slate text-center mb-3">
-                See It <span className="text-brand-pink italic">Made</span>
+                {workshop.videos && workshop.videos.length > 0 ? (
+                  <>See It <span className="text-brand-pink italic">Made</span></>
+                ) : (
+                  <>A Closer <span className="text-brand-pink italic">Look</span></>
+                )}
               </h2>
               <p className="text-center text-gray-600 font-light max-w-2xl mx-auto mb-10">
-                Watch how {workshop.title} pieces come together, from bare board to finished wall hanging.
+                {workshop.videos && workshop.videos.length > 0
+                  ? `Watch how ${workshop.title} pieces come together, from bare board to finished wall hanging.`
+                  : `Finished ${workshop.title} pieces from Kraftykinni.`}
               </p>
 
               {workshop.videos && workshop.videos.length > 0 && (
@@ -229,7 +235,7 @@ export default function WorkshopDetailPage() {
               )}
 
               {workshop.gallery && workshop.gallery.length > 0 && (
-                <div className="columns-2 md:columns-3 gap-6">
+                <div className={workshop.gallery.length === 1 ? 'max-w-md mx-auto' : 'columns-2 md:columns-3 gap-6'}>
                   {workshop.gallery.map((p) => (
                     <figure key={p.id} className="break-inside-avoid mb-6">
                       <img

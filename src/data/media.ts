@@ -1,4 +1,4 @@
-// Rope art photos and videos for the site.
+// Photos and videos for the site (rope art and boho canvas).
 //
 // Single source for both the React pages and scripts/prerender.mjs. The data
 // between the @prerender markers is a plain object literal (no TypeScript, no
@@ -30,7 +30,7 @@ export interface MediaVideo {
   uploadDate: string; // ISO 8601 — the date the video was first published on this site
 }
 
-export const ropeArtMedia: { photos: MediaPhoto[]; videos: MediaVideo[] } = /* @prerender:start */ {
+export const siteMedia: { photos: MediaPhoto[]; videos: MediaVideo[] } = /* @prerender:start */ {
   photos: [
     {
       id: "rope-art-sun-face-on-easel",
@@ -96,6 +96,30 @@ export const ropeArtMedia: { photos: MediaPhoto[]; videos: MediaVideo[] } = /* @
       width: 825,
       height: 1100,
     },
+    {
+      id: "rope-art-party-group-with-finished-pieces",
+      src: "https://cdn.kraftykinni.in/rope-art-party-group-with-finished-pieces-kraftykinni.webp",
+      alt: "A group of guests at a private party in Noida holding up their painted rope art pieces",
+      caption: "A private party group with their painted rope art pieces",
+      width: 663,
+      height: 1100,
+    },
+    {
+      id: "boho-canvas-on-easel",
+      src: "https://cdn.kraftykinni.in/boho-canvas-on-easel-kraftykinni.webp",
+      alt: "A boho-style abstract painting on canvas with black-outlined leaves and flowers, an orange circle and teal, pink and green colour blocks, displayed on a small wooden easel",
+      caption: "A boho canvas painting with outlined leaves and bold colour blocks",
+      width: 1000,
+      height: 1000,
+    },
+    {
+      id: "boho-canvas-nine-tile-grid",
+      src: "https://cdn.kraftykinni.in/boho-canvas-nine-tile-grid-kraftykinni.webp",
+      alt: "Nine small boho-style canvas paintings in a three by three grid, each with a black leaf sprig, sun, arch or dot pattern in warm and cool colour blocks",
+      caption: "Nine boho canvas designs side by side",
+      width: 1200,
+      height: 1097,
+    },
   ],
   videos: [
     {
@@ -151,14 +175,14 @@ export const ropeArtMedia: { photos: MediaPhoto[]; videos: MediaVideo[] } = /* @
 
 export function mediaPhotos(ids: string[]): MediaPhoto[] {
   return ids.map((id) => {
-    const item = ropeArtMedia.photos.find((p) => p.id === id);
+    const item = siteMedia.photos.find((p) => p.id === id);
     if (!item) throw new Error(`media.ts: no photo with id "${id}"`);
     return item;
   });
 }
 
 export function mediaVideo(id: string): MediaVideo {
-  const item = ropeArtMedia.videos.find((v) => v.id === id);
+  const item = siteMedia.videos.find((v) => v.id === id);
   if (!item) throw new Error(`media.ts: no video with id "${id}"`);
   return item;
 }

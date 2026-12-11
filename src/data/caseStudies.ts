@@ -47,6 +47,17 @@ export const caseStudies: CaseStudy[] = /* @prerender:start */ [
     postSlug: "dot-mandala-art-corporate-workshop-noida",
   },
   {
+    id: "noida-corporate-rope-art",
+    audience: "corporate",
+    client: "Corporate office, Noida",
+    activity: "Wall Rope Art",
+    summary: "A team painted round rope art wall hangings at tables set up in their office. The finished pieces were all different: a blue eye design, a pink sky over dark trees and botanical motifs.",
+    groupSize: "20 people",
+    duration: "2 hours",
+    venue: "Office",
+    postSlug: "rope-art-corporate-workshop-noida",
+  },
+  {
     id: "jaypee-greater-noida",
     audience: "school",
     client: "Jaypee Public School, Greater Noida",
