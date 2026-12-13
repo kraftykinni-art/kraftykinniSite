@@ -2396,7 +2396,7 @@ const allBlogPosts: BlogPost[] = [
     metaDescription:
       'Compare three boho wall décor workshops in Delhi NCR: Wall Rope Art, Canvas Pearl Art and Boho Canvas. Duration, materials, group size, ₹600–₹800/person.',
     publishDate: '2026-10-04',
-    updatedDate: '2026-12-10',
+    updatedDate: '2026-12-13',
     category: 'Workshop Guides' as const,
     relatedWorkshop: 'canvas-pearl-art',
     excerpt:
@@ -2445,7 +2445,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         heading: "Which Boho Wall Art Workshop Should You Choose?",
-        body: `Choose **Boho Canvas Art** if you have the shortest time slot or a mixed group of complete beginners. Choose **Wall Rope Art** if you want a more tactile, craft-led session with a hanging piece at the end. Choose **Canvas Pearl Art** if you want a refined keepsake and your group is 15 to 100+, and you have 2 to 2.5 hours for patient, detailed work.\n\nAll three need no prior art experience.`,
+        body: `Choose **Boho Canvas Art** if you have the shortest time slot or a mixed group of complete beginners. Choose **Wall Rope Art** if you want a more tactile, craft-led session with a hanging piece at the end. Choose **Canvas Pearl Art** if you want a refined keepsake and your group is 15 to 100+, and you have 2 to 2.5 hours for patient, detailed work.\n\nAll three need no prior art experience.\n\nWant to try the canvas and rope styles at home first? Our [Boho Wall Art at Home PDF guide](/boho-wall-art-guide) walks you through an 8 × 8 inch leaf canvas and a painted rope wall hanging.`,
       },
       {
         heading: "Booking for Teams, Schools and Private Groups",
@@ -3816,7 +3816,7 @@ const allBlogPosts: BlogPost[] = [
     metaDescription:
       'Eight rope art ideas for boho wall hangings, from sun faces to rainbow arches, with step-by-step videos. Try it in a Delhi NCR workshop from ₹600/person.',
     publishDate: '2026-12-10',
-    updatedDate: '2026-12-11',
+    updatedDate: '2026-12-13',
     category: 'Workshop Guides' as const,
     relatedWorkshop: 'wall-rope-art',
     excerpt:
@@ -3851,7 +3851,7 @@ const allBlogPosts: BlogPost[] = [
       },
       {
         heading: "How a Rope Art Wall Hanging Is Made",
-        body: `Every video in this guide follows the same sequence, whether the board is round or rectangular.`,
+        body: `Every video in this guide follows the same sequence, whether the board is round or rectangular. If you would like the full step-by-step to try at home, see our [Boho Wall Art at Home PDF guide](/boho-wall-art-guide).`,
         listItems: [
           "**Start with a base board.** The videos use round boards, and one set of pieces is made on rectangular boards.",
           "**Glue and coil the rope.** Cotton rope is glued onto the board in a tight spiral from the centre, or laid down in arch shapes on a rectangular board. In the workshop this step takes about 20 to 25 minutes.",
