@@ -345,6 +345,9 @@ if (UNPUBLISHED_SLUGS.size) {
 // listed use PAGE_LASTMOD_DEFAULT.
 const PAGE_LASTMOD_DEFAULT = '2026-10-26';
 const PAGE_LASTMOD = {
+  '/corporate-art-workshops': '2026-12-13', // Jaquar case study linked
+  '/workshops-in-gurgaon': '2026-12-13', // Jaquar case study linked
+  '/workshops/block-printing': '2026-12-13', // Jaquar case study linked
   // '/about': '2026-10-26',
   '/workshops/wall-rope-art': '2026-12-11', // gallery, videos and link to the rope art ideas guide added
   '/workshops/boho-canvas': '2026-12-11', // photo gallery added
@@ -2819,6 +2822,64 @@ City: Delhi / Gurgaon / Noida</code></pre>
     `,
   },
   {
+    path: '/blog/live-block-printing-jaquar-event-gurgaon',
+    title: "Live Block Printing at Jaquar's Event, Gurgaon | Kraftykinni",
+    description: "How Kraftykinni ran a live block printing station at Jaquar Group's Canvas: India Reimagined event in Manesar, Gurgaon. About 100 guests printed.",
+    h1: "Live Block Printing at Jaquar Group's Canvas: India Reimagined Event",
+    ogImage: 'https://cdn.kraftykinni.in/jaquar-live-block-printing-kraftykinni-share.webp',
+    schemas: [
+      { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: "Live Block Printing at Jaquar Group's Canvas: India Reimagined Event", description: "How Kraftykinni ran a live block printing station at Jaquar Group's Canvas: India Reimagined event in Manesar, Gurgaon. About 100 guests printed.", image: 'https://cdn.kraftykinni.in/jaquar-live-block-printing-kraftykinni-share.webp', url: 'https://kraftykinni.in/blog/live-block-printing-jaquar-event-gurgaon', datePublished: '2026-12-13', dateModified: '2026-12-13',
+        author: { '@type': 'Person', name: 'Shramita Govil', url: 'https://kraftykinni.in/about' },
+        publisher: { '@type': 'Organization', name: 'Kraftykinni', url: 'https://kraftykinni.in', logo: { '@type': 'ImageObject', url: 'https://cdn.kraftykinni.in/logo.jpeg' } },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://kraftykinni.in/blog/live-block-printing-jaquar-event-gurgaon' } },
+      { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [{"@type": "Question", "name": "Can block printing run as a live station at a corporate event?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Kraftykinni ran one at Jaquar Group's event in Manesar, Gurgaon, where close to 100 guests printed."}}, {"@type": "Question", "name": "What do guests take home from the station?", "acceptedAnswer": {"@type": "Answer", "text": "Guests printed on handkerchiefs or canvas pouches, whichever they chose, and took their piece home as a keepsake. If someone was not comfortable printing, we made one for them the way they wanted it."}}, {"@type": "Question", "name": "What does a live block printing station cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing is ₹600–₹800 per person. For larger groups it can be discussed over a call and agreed with you."}}, {"@type": "Question", "name": "How early should we book?", "acceptedAnswer": {"@type": "Answer", "text": "Corporate bookings need at least 7 days' notice and a 50% deposit. For a large or premium event, contact us earlier: preparation for this one started almost a month ahead."}}] },
+      videoSchemaFor('jaquar-live-station', 'https://kraftykinni.in/blog/live-block-printing-jaquar-event-gurgaon'),
+    ],
+    bodyContent: `<h1>Live Block Printing at Jaquar Group's Canvas: India Reimagined Event</h1>
+      <p>On 27 and 28 November 2026, Kraftykinni ran a live block printing station at Jaquar Group's <strong>Canvas: India Reimagined</strong> event at its headquarters in Manesar, Gurgaon. Around 600 people were at the event, and close to 100 of them printed at our station.</p>
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-guests-printing-kraftykinni.webp" alt="Guests block printing at the Kraftykinni live station" loading="lazy">
+      <h2>Quick Facts</h2>
+      <p><strong>Client:</strong> Jaquar Group</p>
+      <p><strong>Venue:</strong> Jaquar Group headquarters, Manesar, Gurgaon</p>
+      <p><strong>Event dates:</strong> 27 and 28 November 2026</p>
+      <p><strong>Activity:</strong> Live <a href="/workshops/block-printing">block printing</a> station</p>
+      <p><strong>Guests who printed:</strong> close to 100</p>
+      <p><strong>Station time:</strong> about 3 to 4 hours per day</p>
+      <p><strong>Printed on:</strong> handkerchiefs and canvas pouches</p>
+      <p><strong>Our team:</strong> 4 people</p>
+      <h2>The Brief: Premium and Perfect</h2>
+      <p>The client wanted everything premium and perfect. The booking was confirmed just 10 to 15 days before the event, although our preparation had started almost a month before it.</p>
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-canvas-2026-venue-kraftykinni.webp" alt="Canvas 2026 installation lit up at the Jaquar Group venue" loading="lazy">
+      <h2>Preparation Behind the Counter</h2>
+      <p>We booked the raw material through one of our vendors. The first delivery was not the way we wanted it, so we sent it back to the vendor to be made right. It was a challenging few weeks, and that check mattered.</p>
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-station-setup-kraftykinni.webp" alt="Carved wooden blocks, paint bottles and the Kraftykinni Block Printing Live Station sign" loading="lazy">
+      <h2>At the Live Station</h2>
+      <p>A live station works differently from a seated workshop: guests walk up during the event, pick up a carved wooden block and print. Our team of four looked after the counter.</p>
+      <p>Guests printed on handkerchiefs or canvas pouches, whichever they chose, and took their piece home as a keepsake. If someone was not comfortable printing, we made one for them the way they wanted it.</p>
+      <p>We reached at around 3 PM. From setup to the end of the activity took about 5 to 6 hours, with the station running for 3 to 4 hours each day.</p>
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-guest-stamping-kraftykinni.webp" alt="A guest pressing a wooden block to print" loading="lazy">
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-counter-fabrics-kraftykinni.webp" alt="A guest at the block printing counter with printed fabrics hanging behind" loading="lazy">
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-finished-print-kraftykinni.webp" alt="A printed fabric square with blue, red and black block patterns held up at the event" loading="lazy">
+      ${videoHtml('jaquar-live-station')}
+      <p><a href="https://www.instagram.com/reel/DgzkahVTKao/" target="_blank" rel="noopener noreferrer">Watch the video with audio on Instagram</a></p>
+      <h2>What We Heard Afterwards</h2>
+      <p>The event was booked through an event planner, who shared this feedback with us:</p>
+      <p><strong>"The block printing activity was an absolute hit at the event, and everyone loved it, including the clients."</strong></p>
+      <img src="https://cdn.kraftykinni.in/jaquar-block-printing-team-at-counter-kraftykinni.webp" alt="The Kraftykinni team at the block printing counter" loading="lazy">
+      <h2>Plan a Live Station for Your Event</h2>
+      <p>Send us your event date, venue, expected number of guests and theme. See <a href="/corporate-art-workshops">corporate art workshops</a> for other formats, or <a href="/workshops-in-gurgaon">workshops in Gurgaon</a> for local bookings.</p>
+      <h2>Frequently Asked Questions</h2>
+      <h3>Can block printing run as a live station at a corporate event?</h3>
+      <p>Yes. Kraftykinni ran one at Jaquar Group's event in Manesar, Gurgaon, where close to 100 guests printed.</p>
+      <h3>What do guests take home from the station?</h3>
+      <p>Guests printed on handkerchiefs or canvas pouches, whichever they chose, and took their piece home as a keepsake. If someone was not comfortable printing, we made one for them the way they wanted it.</p>
+      <h3>What does a live block printing station cost?</h3>
+      <p>Pricing is ₹600–₹800 per person. For larger groups it can be discussed over a call and agreed with you.</p>
+      <h3>How early should we book?</h3>
+      <p>Corporate bookings need at least 7 days' notice and a 50% deposit. For a large or premium event, contact us earlier: preparation for this one started almost a month ahead.</p>
+    `,
+  },
+  {
     path: '/blog/rope-art-corporate-workshop-noida',
     title: "Rope Art Corporate Workshop in Noida | Kraftykinni",
     description: "A 20-person team at a Noida office painted rope art wall hangings in a 2-hour Kraftykinni workshop. See the pieces they made and how to plan one.",
@@ -3164,7 +3225,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <h2>Do You Need Experience?</h2>
       <p>No. The technique is straightforward: load the block, press firmly and lift cleanly. Shramita demonstrates first and then guides everyone through spacing, pattern repetition and colour combinations.</p>
       <h2>Who Books a Block Printing Workshop</h2>
-      <p>It suits corporate cultural events, school heritage days, college fests and team-building sessions. Companies also book it as a wellness activity, because the stamping rhythm is calming. See <a href="/corporate-art-workshops">corporate art workshops</a> and <a href="/school-art-workshops">school art workshops</a> for group formats.</p>
+      <p>It suits corporate cultural events, school heritage days, college fests and team-building sessions. Companies also book it as a wellness activity, because the stamping rhythm is calming. See <a href="/corporate-art-workshops">corporate art workshops</a> and <a href="/school-art-workshops">school art workshops</a> for group formats. For a large event, see our <a href="/blog/live-block-printing-jaquar-event-gurgaon">live block printing station for Jaquar Group</a>.</p>
       <p>Private groups book it too. For a real example, read about a <a href="/blog/block-printing-workshop-delhi-israeli-family">private block printing workshop in Delhi for a mother and daughter visiting from Israel</a>.</p>
       <h2>Group Size, Cost and Booking</h2>
       <p>Kraftykinni runs Block Printing for groups of 20 to 200+ across Delhi, Gurgaon and Noida, at your venue. Pricing is ₹600–₹800 per person with all materials included. For corporate groups it is <strong>₹800</strong> for 20–50 people, <strong>₹700</strong> for 50–100 and <strong>₹600</strong> for 100+.</p>
@@ -3786,7 +3847,7 @@ const EE_GURGAON_LINK = ['/employee-engagement-activities-gurgaon', 'Employee en
 const EE_NOIDA_LINK = ['/employee-engagement-activities-noida', 'Employee engagement activities in Noida'];
 const EXTRA_INTERNAL_LINKS = {
   '/workshops-in-delhi':   { heading: 'Related reading', links: [BIRTHDAY_LINK, EE_GURGAON_LINK, EE_NOIDA_LINK] },
-  '/workshops-in-gurgaon': { heading: 'Related reading', links: [BIRTHDAY_LINK, EE_GURGAON_LINK] },
+  '/workshops-in-gurgaon': { heading: 'Related reading', links: [['/blog/live-block-printing-jaquar-event-gurgaon', 'Case study: live block printing at Jaquar Group, Gurgaon'], BIRTHDAY_LINK, EE_GURGAON_LINK] },
   '/workshops-in-noida':   { heading: 'Related reading', links: [BIRTHDAY_LINK, EE_NOIDA_LINK] },
   '/corporate-art-workshops': { heading: 'Employee engagement by city', links: [EE_GURGAON_LINK, EE_NOIDA_LINK] },
   '/private-art-workshops':   { heading: 'Planning a birthday party?', links: [BIRTHDAY_LINK, KIDS_BIRTHDAY_LINK] },
@@ -3798,7 +3859,8 @@ function internalLinksHtmlFor(routePath) {
   if (wm && WORKSHOPS_DATA[wm[1]]) {
     const rel = relatedWorkshopsFor(wm[1]);
     if (!rel.length) return '';
-    return `<h2>Related Workshops</h2>${linkListHtml(rel.map((x) => [`/workshops/${x}`, WORKSHOPS_DATA[x].title]))}`;
+    const study = wm[1] === 'block-printing' ? '<p><a href="/blog/live-block-printing-jaquar-event-gurgaon">Case study: live block printing at Jaquar Group, Gurgaon</a></p>' : '';
+    return study + `<h2>Related Workshops</h2>${linkListHtml(rel.map((x) => [`/workshops/${x}`, WORKSHOPS_DATA[x].title]))}`;
   }
   const bm = routePath.match(/^\/blog\/(.+)$/);
   if (bm) {
@@ -4353,6 +4415,7 @@ const sitemapEntries = [
   { loc: '/blog/texture-art-workshop-delhi-ncr-beginners-guide', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/boho-wall-art-workshop-delhi-ncr', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/rope-art-ideas-boho-wall-hangings', priority: '0.8', changefreq: 'monthly' },
+  { loc: '/blog/live-block-printing-jaquar-event-gurgaon', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/rope-art-corporate-workshop-noida', priority: '0.8', changefreq: 'yearly' },
   { loc: '/blog/team-building-activities-noida-2026', priority: '0.8', changefreq: 'monthly' },
   { loc: '/blog/painting-workshop-for-adults-delhi-ncr-groups', priority: '0.8', changefreq: 'monthly' },

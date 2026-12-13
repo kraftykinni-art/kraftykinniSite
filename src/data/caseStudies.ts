@@ -25,6 +25,17 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = /* @prerender:start */ [
   {
+    id: "jaquar-gurgaon",
+    audience: "corporate",
+    client: "Jaquar Group, Manesar (Gurgaon)",
+    activity: "Live block printing station",
+    summary: "A live station at the Canvas: India Reimagined event on 27 and 28 November 2026, run by a team of four. Guests printed handkerchiefs and canvas pouches and took them home.",
+    groupSize: "Close to 100 guests printed",
+    duration: "3 to 4 hours per day",
+    venue: "Jaquar Group headquarters",
+    postSlug: "live-block-printing-jaquar-event-gurgaon",
+  },
+  {
     id: "cars24-gurgaon",
     audience: "corporate",
     client: "Cars24, Gurgaon",

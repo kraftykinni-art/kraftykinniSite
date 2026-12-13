@@ -207,6 +207,7 @@ const relatedReading: Record<keyof typeof locationData, { to: string; label: str
     { to: '/employee-engagement-activities-noida', label: 'Employee engagement activities in Noida' },
   ],
   gurgaon: [
+    { to: '/blog/live-block-printing-jaquar-event-gurgaon', label: 'Case study: live block printing at Jaquar Group, Gurgaon' },
     { to: '/blog/art-workshop-ideas-birthday-party-delhi-ncr', label: 'Art workshop ideas for birthday parties in Delhi NCR' },
     { to: '/employee-engagement-activities-gurgaon', label: 'Employee engagement activities in Gurgaon' },
   ],

@@ -267,6 +267,14 @@ export default function WorkshopDetailPage() {
           </section>
         )}
 
+        {workshop.id === 'block-printing' && (
+          <p className="py-6 text-center">
+            <Link to="/blog/live-block-printing-jaquar-event-gurgaon" className="text-brand-pink font-medium hover:underline underline-offset-4">
+              Case study: live block printing at Jaquar Group, Gurgaon →
+            </Link>
+          </p>
+        )}
+
         {/* Home guide (Gumroad) — shown only on the block printing workshop */}
         {workshop.id === 'block-printing' && (
           <section className="py-10 bg-brand-pink/5">

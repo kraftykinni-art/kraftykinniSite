@@ -123,6 +123,18 @@ export const siteMedia: { photos: MediaPhoto[]; videos: MediaVideo[] } = /* @pre
   ],
   videos: [
     {
+      id: "jaquar-live-station",
+      src: "https://cdn.kraftykinni.in/jaquar-live-block-printing-kraftykinni.mp4",
+      poster: "https://cdn.kraftykinni.in/jaquar-live-block-printing-kraftykinni-poster.webp",
+      width: 478,
+      height: 850,
+      durationSeconds: 23,
+      name: "Live block printing station at Jaquar Group's event",
+      description: "Guests block printing at the Kraftykinni live station during Jaquar Group's Canvas: India Reimagined event.",
+      caption: "Inside the live block printing station",
+      uploadDate: "2026-12-13",
+    },
+    {
       id: "rope-art-sun-face-wall-hanging",
       src: "https://cdn.kraftykinni.in/rope-art-sun-face-wall-hanging-process-kraftykinni.mp4",
       poster: "https://cdn.kraftykinni.in/rope-art-sun-face-wall-hanging-poster-kraftykinni.webp",
