@@ -32,13 +32,44 @@ export const BLOCK_PRINTING_GUIDE = {
   },
 } as const;
 
+// ─── Boho Wall Art at Home (canvas + coiled rope) ───────────────────────────
+// Image files live on the CDN under /guides/boho-wall-art/. Upload the six
+// WebP files listed below before deploying, or the page will show no images.
+
+export const BOHO_CDN_BASE = 'https://cdn.kraftykinni.in/guides/boho-wall-art';
+
+export const BOHO_WALL_ART_GUIDE = {
+  slug: 'boho-wall-art-guide',
+  campaign: 'boho-wall-art-guide', // utm_campaign on Gumroad analytics
+  title: 'Boho Wall Art at Home',
+  subtitle: 'Paint on canvas and coiled rope',
+  gumroadUrl: 'https://kraftykinni.gumroad.com/l/boho-wall-art-guide',
+  price: '5.99', // number only, used in the Product schema
+  currency: 'USD',
+  priceLabel: '$5.99', // what visitors see on the button
+  pages: 28,
+  lessons: 7,
+  projects: 2,
+  images: {
+    cover: `${BOHO_CDN_BASE}/cover-page.webp`, // 909 x 1286, guide cover
+    og: `${BOHO_CDN_BASE}/boho-wall-art-guide-og.webp`, // 1200 x 630, social share
+    previews: [
+      { src: `${BOHO_CDN_BASE}/preview-materials.webp`, alt: 'Guide page: Lesson 1, materials and shopping list' },
+      { src: `${BOHO_CDN_BASE}/preview-colour-palettes.webp`, alt: 'Guide page: Lesson 2, colour palettes' },
+      { src: `${BOHO_CDN_BASE}/preview-canvas-project.webp`, alt: 'Guide page: project 1, abstract leaf canvas' },
+      { src: `${BOHO_CDN_BASE}/preview-rope-project.webp`, alt: 'Guide page: project 2, painted rope wall hanging' },
+    ],
+  },
+} as const;
+
 export function isGuideLive(url: string): boolean {
   return url.startsWith('https://');
 }
 
 // Adds UTM tags so Gumroad analytics can show which button a visitor came from.
 // The clean product URL (G.gumroadUrl) is still used in the Product schema.
-export function guideBuyUrl(url: string, where: string): string {
+// `campaign` defaults to the block printing guide so existing callers are unchanged.
+export function guideBuyUrl(url: string, where: string, campaign = 'block-printing-guide'): string {
   const sep = url.includes('?') ? '&' : '?';
-  return `${url}${sep}utm_source=kraftykinni.in&utm_medium=website&utm_campaign=block-printing-guide&utm_content=${encodeURIComponent(where)}`;
+  return `${url}${sep}utm_source=kraftykinni.in&utm_medium=website&utm_campaign=${encodeURIComponent(campaign)}&utm_content=${encodeURIComponent(where)}`;
 }

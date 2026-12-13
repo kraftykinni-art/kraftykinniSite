@@ -290,6 +290,21 @@ export default function WorkshopDetailPage() {
           </section>
         )}
 
+        {/* Home guide (Gumroad) — shown on the boho canvas and wall rope art workshops */}
+        {(workshop.id === 'boho-canvas' || workshop.id === 'wall-rope-art') && (
+          <section className="py-10 bg-brand-pink/5">
+            <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+              <p className="font-serif text-xl font-bold text-brand-slate mb-2">Want to try it at home first?</p>
+              <p className="text-gray-600 font-light mb-4">
+                Make boho wall art at home with our beginner PDF guide: an abstract leaf canvas and a painted rope wall hanging.
+              </p>
+              <Link to="/boho-wall-art-guide" className="inline-flex items-center gap-2 text-brand-pink font-medium hover:underline underline-offset-4">
+                See the guide <ArrowRight size={16} />
+              </Link>
+            </div>
+          </section>
+        )}
+
         {/* Pricing snapshot */}
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

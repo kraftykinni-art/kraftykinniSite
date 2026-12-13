@@ -84,6 +84,7 @@ function siteFooterLinks(lastMod) {
       </p>
       <p>
         <a href="/block-printing-guide">Block Printing Guide (PDF)</a> ·
+        <a href="/boho-wall-art-guide">Boho Wall Art Guide (PDF)</a> ·
         <a href="/about">About Kraftykinni</a> ·
         <a href="/#contact">Contact / Book a Workshop</a> ·
         <a href="/privacy-policy">Privacy Policy</a> ·
@@ -349,8 +350,9 @@ const PAGE_LASTMOD = {
   '/workshops-in-gurgaon': '2026-12-13', // Jaquar case study linked
   '/workshops/block-printing': '2026-12-13', // Jaquar case study linked
   // '/about': '2026-10-26',
-  '/workshops/wall-rope-art': '2026-12-11', // gallery, videos and link to the rope art ideas guide added
-  '/workshops/boho-canvas': '2026-12-11', // photo gallery added
+  '/workshops/wall-rope-art': '2026-12-13', // link to the boho wall art PDF guide added
+  '/workshops/boho-canvas': '2026-12-13', // link to the boho wall art PDF guide added
+  '/boho-wall-art-guide': '2026-12-13', // new PDF guide page
   '/corporate-art-workshops': '2026-12-11', // Noida rope art case study card added
 };
 function lastModFor(routePath) {
@@ -859,6 +861,71 @@ City: Delhi / Gurgaon / Noida</code></pre>
       <p>It is the home version of the Kraftykinni block printing workshop. It is a PDF without live guidance, while the workshop is led in person by Shramita Govil for groups in Delhi, Gurgaon and Noida.</p>
       <h3>Are the pictures real?</h3>
       <p>Some illustrations in the guide are AI-generated. The studio tote, the group workshop photo and the author portrait are real photographs from Kraftykinni.</p>
+      <h3>Who sells and delivers it?</h3>
+      <p>Payment and delivery are handled by Gumroad. Refunds follow the policy shown on the product page. See the <a href="/terms-of-service">Terms of Service</a> and the <a href="/privacy-policy">Privacy Policy</a>.</p>
+    `,
+  },
+
+  {
+    path: '/boho-wall-art-guide',
+    title: 'Boho Wall Art at Home: Beginner PDF Guide | Kraftykinni',
+    description: 'A 28-page beginner PDF guide to boho wall art at home: an 8 x 8 inch leaf canvas and a painted coiled rope wall hanging. By Kraftykinni, Delhi NCR.',
+    ogImage: 'https://cdn.kraftykinni.in/guides/boho-wall-art/boho-wall-art-guide-og.webp',
+    h1: 'Boho Wall Art at Home: A Beginner PDF Guide',
+    bodyContent: `
+      <h1>Boho Wall Art at Home: A Beginner PDF Guide</h1>
+      <p>Boho Wall Art at Home is a 28-page beginner guide from Kraftykinni, an art workshop studio in Delhi NCR. It takes you through two projects, an 8 x 8 inch abstract leaf canvas and a painted coiled rope wall hanging on an 8 inch round board, one clear step at a time, with no experience needed. The guide is a PDF that you download after paying on Gumroad.</p>
+      <h2>At a glance</h2>
+      <ul>
+        <li>Format: PDF, A4, 28 pages</li>
+        <li>7 lessons and 2 projects (a leaf canvas and a rope wall hanging)</li>
+        <li>Price: $5.99, paid and delivered through Gumroad</li>
+        <li>Text and photos, no videos</li>
+      </ul>
+      <h2>Two pieces you will finish</h2>
+      <ul>
+        <li>Abstract leaf canvas (8 x 8 inch): pencil sketch, colour shapes, black leaves, then white dots and curved lines.</li>
+        <li>Painted rope wall hanging (8 inch round board, about 12 m of 3 mm cotton rope): glue and coil the rope, then paint it with a sun, leaves or arches.</li>
+      </ul>
+      <h2>What is inside the guide</h2>
+      <ul>
+        <li>A printable quick-start page and the 5 beginner mistakes to avoid</li>
+        <li>Materials and a shopping list, with rope amounts for 6 to 12 inch boards</li>
+        <li>Three colour palettes: earthy, ocean and sunset</li>
+        <li>Practice shapes (leaves, arches, a sun and dots) and four composition layouts</li>
+        <li>Step-by-step canvas and rope projects</li>
+        <li>More design ideas: arches, a sun face and a landscape</li>
+        <li>Finishing, hanging and care, troubleshooting and beginner questions</li>
+        <li>Printable circle and square practice templates</li>
+      </ul>
+      <h2>Who this guide is for</h2>
+      <ul>
+        <li>You have never painted, or never worked with rope, and want clear steps.</li>
+        <li>You want boho wall décor you made yourself for your own home or as a gift.</li>
+        <li>You want to try canvas and rope art at home before joining a workshop.</li>
+        <li>You are a parent or teacher planning a relaxed art afternoon, with adults handling any cutting.</li>
+      </ul>
+      <h2>Who it is not for</h2>
+      <ul>
+        <li>You want video lessons. The guide is a text-and-photo PDF with no videos.</li>
+        <li>You want someone to guide you live. For that, see the <a href="/workshops/boho-canvas">Boho Canvas workshop</a> or the <a href="/workshops/wall-rope-art">Wall Rope Art workshop</a>.</li>
+        <li>You expect paints, canvas, rope or boards to come with it. The guide is a PDF only, so you buy the materials yourself.</li>
+      </ul>
+      <h2>Who wrote it</h2>
+      <p>Kraftykinni runs art workshops for companies, schools and private groups in Delhi, Gurgaon and Noida. The studio is led by Shramita Govil, a Fevicryl Certified Artist. This guide brings the ideas behind the <a href="/workshops/boho-canvas">Kraftykinni Boho Canvas workshop</a> and the <a href="/workshops/wall-rope-art">Wall Rope Art workshop</a> to your table at home. For more rope designs, see <a href="/blog/rope-art-ideas-boho-wall-hangings">rope art ideas: 8 boho wall hanging designs</a>.</p>
+      <h2>Questions</h2>
+      <h3>What materials do I need?</h3>
+      <p>Acrylic paints, flat and fine brushes, a square canvas, 3 mm cotton rope, a round MDF board, an adhesive such as Fevicol or a clear craft glue, scissors and a pencil. The guide has a full shopping list.</p>
+      <h3>Do I need any art experience?</h3>
+      <p>No. The guide starts with simple shapes and colour palettes, then takes you through the canvas and the rope piece one step at a time.</p>
+      <h3>Is this a video course?</h3>
+      <p>No. It is a text-and-photo PDF guide with no videos. If you would rather learn in person, Kraftykinni runs boho canvas and rope art workshops in Delhi, Gurgaon and Noida.</p>
+      <h3>Are the paints, canvas, rope and boards included?</h3>
+      <p>No. The guide is a PDF only. No physical kit or materials are shipped, so you buy the supplies yourself using the shopping list inside.</p>
+      <h3>Can I look inside before buying?</h3>
+      <p>Yes. The guide page shows four sample pages: materials, colour palettes, the canvas project and the rope project.</p>
+      <h3>Are the pictures real?</h3>
+      <p>Some images in the guide are AI-generated illustrations, and the last page of the guide lists which ones. The rope steps are frames from real Kraftykinni sessions.</p>
       <h3>Who sells and delivers it?</h3>
       <p>Payment and delivery are handled by Gumroad. Refunds follow the policy shown on the product page. See the <a href="/terms-of-service">Terms of Service</a> and the <a href="/privacy-policy">Privacy Policy</a>.</p>
     `,
@@ -1594,7 +1661,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
     title: 'Boho Art on Canvas: Group Workshop, Delhi NCR | Kraftykinni',
     description: 'Paint boho art on canvas in a guided group workshop: earthy tones, layered shapes, no drawing skills needed. Delhi, Gurgaon, Noida. From ₹600/person.',
     h1: 'Boho Canvas Art Workshop in Delhi NCR',
-    bodyContent: `<h1>Boho Canvas Art Workshop in Delhi NCR</h1><p>Boho Canvas Art combines warm earthy tones, abstract composition, and layered textures into a painting style that looks impressive but requires no drawing skills. Participants learn to blend colours, layer shapes, and create the bohemian aesthetic that has become one of the most popular contemporary art styles for home décor. Each canvas is unique to the person who painted it.</p><p>Materials for the session include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> acrylic colours, the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A finished boho-style canvas painting in earthy, warm tones — ready to hang at home or gift.</p><h2>Who it is for</h2><p>Popular choice for corporate team events, art days at schools and colleges, and private birthday or kitty parties. Duration: 1.5 to 2 hours. All materials included. Pricing from ₹600 per person.</p><h2>A closer look</h2><p>Finished Boho Canvas pieces from Kraftykinni.</p>${photoHtml('boho-canvas-nine-tile-grid')}${photoHtml('boho-canvas-on-easel')}${workshopFaqHtml('boho-canvas')}`,
+    bodyContent: `<h1>Boho Canvas Art Workshop in Delhi NCR</h1><p>Boho Canvas Art combines warm earthy tones, abstract composition, and layered textures into a painting style that looks impressive but requires no drawing skills. Participants learn to blend colours, layer shapes, and create the bohemian aesthetic that has become one of the most popular contemporary art styles for home décor. Each canvas is unique to the person who painted it.</p><p>Materials for the session include <a href="https://www.pidilite.com/consumer-brands/fevicryl" rel="noopener">Fevicryl</a> acrylic colours, the certified product line Shramita Govil trained on.</p><h2>What you make</h2><p>A finished boho-style canvas painting in earthy, warm tones — ready to hang at home or gift.</p><h2>Who it is for</h2><p>Popular choice for corporate team events, art days at schools and colleges, and private birthday or kitty parties. Duration: 1.5 to 2 hours. All materials included. Pricing from ₹600 per person.</p><h2>A closer look</h2><p>Finished Boho Canvas pieces from Kraftykinni.</p>${photoHtml('boho-canvas-nine-tile-grid')}${photoHtml('boho-canvas-on-easel')}<p>Want to try it at home first? See the <a href="/boho-wall-art-guide">Boho Wall Art at Home PDF guide</a>.</p>${workshopFaqHtml('boho-canvas')}`,
   },
   {
     path: '/workshops/bottle-lamp-art',
@@ -1711,7 +1778,7 @@ City: Delhi / Gurgaon / Noida</code></pre>
     ogImage: 'https://cdn.kraftykinni.in/assets/wall-rope-art-opt.webp',
     schemas: ['rope-art-leaf-and-sunrise-wall-hangings', 'rope-art-sun-face-wall-hanging'].map((id) => videoSchemaFor(id, 'https://kraftykinni.in/workshops/wall-rope-art')),
     h1: 'Wall Rope Art Workshop in Delhi NCR',
-    bodyContent: `<h1>Wall Rope Art Workshop in Delhi NCR</h1><p>Wall Rope Art is one of our most visually striking workshops — participants coil natural cotton rope into circular forms and paint them with earthy botanical motifs, sunrise scenes, and boho-inspired designs that become show-stopping wall décor. The combination of tactile rope-work and freehand painting makes it uniquely satisfying: part sculpture, part canvas. Every piece is different, and every participant walks away genuinely surprised by what they have created.</p><p>The rope-coiling technique is related to <a href="https://en.wikipedia.org/wiki/Macram%C3%A9" rel="noopener">macramé</a>, a centuries-old knotting craft traditionally used for wall hangings, plant holders, and home décor.</p><h2>What you make</h2><p>A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.</p><h2>Who it is for</h2><p>Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired. Duration: 2 to 2.5 hours. Groups from 20 to 200+. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The two-stage process — coiling then painting — keeps participants engaged for the full session. The coiling phase is meditative and collaborative; the painting phase is expressive and personal. No two finished pieces look the same, which sparks genuine conversation and creative pride across the group.</p><h2>See it made</h2><p>Watch how Wall Rope Art pieces come together, from bare board to finished wall hanging.</p>${videoHtml('rope-art-leaf-and-sunrise-wall-hangings')}${videoHtml('rope-art-sun-face-wall-hanging')}${['rope-art-group-holding-finished-pieces', 'rope-art-finished-pieces-on-table', 'rope-art-sun-face-on-easel', 'rope-art-blue-and-red-botanical-wall-hangings', 'rope-art-orange-flower-piece', 'rope-art-pink-sky-piece', 'rope-art-monstera-leaf-piece', 'rope-art-teal-arch-piece', 'rope-art-party-group-with-finished-pieces'].map(photoHtml).join('')}<p><a href="/blog/rope-art-ideas-boho-wall-hangings">Rope art ideas: 8 boho wall hanging designs</a></p><h2>Frequently Asked Questions</h2><h3>What is Wall Rope Art?</h3><p>Wall Rope Art is a craft technique where natural cotton rope is coiled and glued into a circular form, then painted with earthy colours, botanical motifs, and boho-inspired designs. The finished piece is a unique wall hanging that combines the texture of natural rope with hand-painted artwork.</p><h3>Do I need any art experience to participate?</h3><p>No experience is required. Shramita guides participants through the coiling technique and the painting process step by step. The rope provides a natural, forgiving surface to paint on — even participants who consider themselves non-artists consistently produce beautiful results.</p><h3>How long does a Wall Rope Art workshop take?</h3><p>A Wall Rope Art session runs for 2 to 2.5 hours, including a demonstration of the coiling technique, guided painting of botanical and boho motifs, a drying period, and fitting of the jute hanging cord so the piece is ready to display immediately.</p>`,
+    bodyContent: `<h1>Wall Rope Art Workshop in Delhi NCR</h1><p>Wall Rope Art is one of our most visually striking workshops — participants coil natural cotton rope into circular forms and paint them with earthy botanical motifs, sunrise scenes, and boho-inspired designs that become show-stopping wall décor. The combination of tactile rope-work and freehand painting makes it uniquely satisfying: part sculpture, part canvas. Every piece is different, and every participant walks away genuinely surprised by what they have created.</p><p>The rope-coiling technique is related to <a href="https://en.wikipedia.org/wiki/Macram%C3%A9" rel="noopener">macramé</a>, a centuries-old knotting craft traditionally used for wall hangings, plant holders, and home décor.</p><h2>What you make</h2><p>A hand-coiled rope wall hanging painted with earthy botanical and boho motifs — unique, display-ready home décor.</p><h2>Who it is for</h2><p>Ideal for corporate team-building events, school art days, private parties, and bachelorette events where a distinctive, Instagram-worthy takeaway is desired. Duration: 2 to 2.5 hours. Groups from 20 to 200+. All materials included. Pricing from ₹600 per person.</p><h2>Why this activity works for corporate teams</h2><p>The two-stage process — coiling then painting — keeps participants engaged for the full session. The coiling phase is meditative and collaborative; the painting phase is expressive and personal. No two finished pieces look the same, which sparks genuine conversation and creative pride across the group.</p><h2>See it made</h2><p>Watch how Wall Rope Art pieces come together, from bare board to finished wall hanging.</p>${videoHtml('rope-art-leaf-and-sunrise-wall-hangings')}${videoHtml('rope-art-sun-face-wall-hanging')}${['rope-art-group-holding-finished-pieces', 'rope-art-finished-pieces-on-table', 'rope-art-sun-face-on-easel', 'rope-art-blue-and-red-botanical-wall-hangings', 'rope-art-orange-flower-piece', 'rope-art-pink-sky-piece', 'rope-art-monstera-leaf-piece', 'rope-art-teal-arch-piece', 'rope-art-party-group-with-finished-pieces'].map(photoHtml).join('')}<p><a href="/blog/rope-art-ideas-boho-wall-hangings">Rope art ideas: 8 boho wall hanging designs</a></p><p>Want to try it at home first? See the <a href="/boho-wall-art-guide">Boho Wall Art at Home PDF guide</a>.</p><h2>Frequently Asked Questions</h2><h3>What is Wall Rope Art?</h3><p>Wall Rope Art is a craft technique where natural cotton rope is coiled and glued into a circular form, then painted with earthy colours, botanical motifs, and boho-inspired designs. The finished piece is a unique wall hanging that combines the texture of natural rope with hand-painted artwork.</p><h3>Do I need any art experience to participate?</h3><p>No experience is required. Shramita guides participants through the coiling technique and the painting process step by step. The rope provides a natural, forgiving surface to paint on — even participants who consider themselves non-artists consistently produce beautiful results.</p><h3>How long does a Wall Rope Art workshop take?</h3><p>A Wall Rope Art session runs for 2 to 2.5 hours, including a demonstration of the coiling technique, guided painting of botanical and boho motifs, a drying period, and fitting of the jute hanging cord so the piece is ready to display immediately.</p>`,
   },
 
   // ── Botanical Dyeing Printing ────────────────────────────────────────────
@@ -4384,6 +4451,7 @@ const sitemapEntries = [
   { loc: '/employee-engagement-activities-noida', priority: '0.8', changefreq: 'monthly' },
   { loc: '/about',                         priority: '0.6', changefreq: 'yearly'  },
   { loc: '/block-printing-guide',          priority: '0.6', changefreq: 'monthly' },
+  { loc: '/boho-wall-art-guide',           priority: '0.6', changefreq: 'monthly' },
   { loc: '/privacy-policy',               priority: '0.2', changefreq: 'yearly'  },
   { loc: '/terms-of-service',             priority: '0.2', changefreq: 'yearly'  },
   { loc: '/blog',                          priority: '0.7', changefreq: 'weekly'  },

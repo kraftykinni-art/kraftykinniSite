@@ -21,6 +21,7 @@ const ThankYouPage = lazy(() => import('./pages/ThankYouPage'));
 const BlogPage = lazy(() => import('./pages/BlogPage'));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
 const BlockPrintingGuidePage = lazy(() => import('./pages/BlockPrintingGuidePage'));
+const BohoWallArtGuidePage = lazy(() => import('./pages/BohoWallArtGuidePage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 const ReviewRedirectPage = lazy(() => import('./pages/ReviewRedirectPage'));
 const EmployeeEngagementGurgaonPage = lazy(() => import('./pages/EmployeeEngagementGurgaonPage'));
@@ -62,6 +63,7 @@ export default function App() {
           <Route path="/employee-engagement-activities-gurgaon" element={<EmployeeEngagementGurgaonPage />} />
           <Route path="/employee-engagement-activities-noida" element={<EmployeeEngagementNoidaPage />} />
         <Route path="/block-printing-guide" element={<BlockPrintingGuidePage />} />
+        <Route path="/boho-wall-art-guide" element={<BohoWallArtGuidePage />} />
         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="/terms-of-service" element={<TermsOfServicePage />} />
         <Route path="/blog" element={<BlogPage />} />

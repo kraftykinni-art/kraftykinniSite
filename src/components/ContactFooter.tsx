@@ -63,6 +63,7 @@ export default function ContactFooter() {
         { label: "FAQ",               to: "/#faq" },
         { label: "Contact",           to: "/#contact" },
         { label: "Block Printing Guide (PDF)", to: "/block-printing-guide" },
+        { label: "Boho Wall Art Guide (PDF)", to: "/boho-wall-art-guide" },
         { label: "Privacy Policy",    to: "/privacy-policy" },
         { label: "Terms of Service",  to: "/terms-of-service" },
       ],
